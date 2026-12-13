@@ -1,0 +1,79 @@
+[
+  {
+    "slug": "Sijing129/ISCC-FL",
+    "url": "https://github.com/Sijing129/ISCC-FL",
+    "stars": 40,
+    "stars_human": "40",
+    "category": "Paper Implementations",
+    "paper_key": null,
+    "paper_name": "",
+    "paper_url": "",
+    "description": "Code for Integrated Sensing, Communication, and Computation in Over-the-Air Federated Edge Learning."
+  },
+  {
+    "slug": "hku-icl/MisAlignedOAC",
+    "url": "https://github.com/hku-icl/MisAlignedOAC",
+    "stars": 28,
+    "stars_human": "28",
+    "category": "Paper Implementations",
+    "paper_key": null,
+    "paper_name": "",
+    "paper_url": "",
+    "description": "Official code for Federated Edge Learning with Misaligned Over-The-Air Computation."
+  },
+  {
+    "slug": "goldenBill/Byzantine_AirComp",
+    "url": "https://github.com/goldenBill/Byzantine_AirComp",
+    "stars": 26,
+    "stars_human": "26",
+    "category": "Paper Implementations",
+    "paper_key": null,
+    "paper_name": "",
+    "paper_url": "",
+    "description": "Official code for Byzantine-Resilient Federated Machine Learning via Over-the-Air Computation."
+  },
+  {
+    "slug": "liqiao19/MD-AirComp",
+    "url": "https://github.com/liqiao19/MD-AirComp",
+    "stars": 25,
+    "stars_human": "25",
+    "category": "Paper Implementations",
+    "paper_key": null,
+    "paper_name": "",
+    "paper_url": "",
+    "description": "Code for Massive Digital Over-the-Air Computation for Communication-Efficient Federated Edge Learning."
+  },
+  {
+    "slug": "henrikhellstrom93/CoMAC-FL",
+    "url": "https://github.com/henrikhellstrom93/CoMAC-FL",
+    "stars": 11,
+    "stars_human": "11",
+    "category": "Paper Implementations",
+    "paper_key": null,
+    "paper_name": "",
+    "paper_url": "",
+    "description": "Simulation code for Federated Learning with Over-the-Air Computation."
+  },
+  {
+    "slug": "selimfirat/oac-based-private-ensembles",
+    "url": "https://github.com/selimfirat/oac-based-private-ensembles",
+    "stars": 3,
+    "stars_human": "3",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2202.03129",
+    "paper_name": "AirComp-Ensemble",
+    "paper_url": "https://arxiv.org/abs/2202.03129",
+    "description": "Aggregates ensemble predictions from multiple wireless edge devices over the air while concealing individual model outputs."
+  },
+  {
+    "slug": "ipc-lab/kaira",
+    "url": "https://github.com/ipc-lab/kaira",
+    "stars": 63,
+    "stars_human": "63",
+    "category": "Simulation Toolkits",
+    "paper_key": null,
+    "paper_name": "",
+    "paper_url": "",
+    "description": "PyTorch-based toolkit for simulating wireless channels and physical-layer machine learning systems."
+  }
+]

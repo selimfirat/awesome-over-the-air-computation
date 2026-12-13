@@ -1,0 +1,122 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+    <img src="./assets/banner-light.svg" alt="Awesome Over-the-Air Computation" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://awesome.re"><img src="https://img.shields.io/badge/awesome-AirComp-0F766E?style=flat-square&labelColor=111827" alt="Awesome Over-the-Air Computation"></a>
+  <a href="#papers"><img src="https://img.shields.io/badge/papers-10-0F766E?style=flat-square&labelColor=111827" alt="Papers"></a>
+  <a href="#open-source-repositories"><img src="https://img.shields.io/badge/repos-7-0F766E?style=flat-square&labelColor=111827" alt="Open-Source Repositories"></a>
+  <a href="#updates"><img src="https://img.shields.io/badge/updated-2026--12--13-0F766E?style=flat-square&labelColor=111827" alt="Last Updated"></a>
+  <a href="https://github.com/selimfirat/awesome-over-the-air-computation/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/selimfirat/awesome-over-the-air-computation/ci.yml?branch=main&label=checks&style=flat-square&color=0F766E&labelColor=111827" alt="Repo Integrity Checks"></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-CC0--1.0-0F766E?style=flat-square&labelColor=111827" alt="License: CC0-1.0"></a>
+</p>
+
+Curated list of papers, benchmarks, and repositories on **AirComp**.
+
+## Contents
+
+- [Papers](#papers)
+  - [Over-the-Air Edge Inference & Privacy](#over-the-air-edge-inference-privacy) (2)
+  - [Over-the-Air Federated Learning (AirFL)](#over-the-air-federated-learning-airfl) (4)
+  - [Power Control, MIMO, RIS & Scaling Laws](#power-control-mimo-ris-scaling-laws) (4)
+- [Open-Source Repositories](#open-source-repositories) (7)
+  - [Paper Implementations](#paper-implementations)
+  - [Simulation Toolkits](#simulation-toolkits)
+- [Scope and Inclusion Criteria](#scope-and-inclusion-criteria)
+- [Data Files](#data-files)
+- [Updates](#updates)
+- [Contributing](#contributing)
+
+## Papers
+
+### Over-the-Air Edge Inference & Privacy
+
+| Paper | Venue | Focus | Links | Year | Cites |
+| :--- | :---: | :--- | :--- | :---: | :---: |
+| [**Over-the-Air Ensemble Inference with Model Privacy**](https://arxiv.org/abs/2202.03129) | ISIT | Aggregates ensemble predictions from multiple wireless edge devices over the air while concealing individual model outputs. | [![arXiv](https://img.shields.io/badge/arXiv-991B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2202.03129) [![PDF](https://img.shields.io/badge/PDF-7F1D1D?style=flat-square&logo=readthedocs&logoColor=white)](https://arxiv.org/pdf/2202.03129) [![Code](https://img.shields.io/badge/Code-334155?style=flat-square&logo=github&logoColor=white)](https://github.com/selimfirat/oac-based-private-ensembles) | <a><img src="https://img.shields.io/badge/2022-111827?style=flat-square" alt="2022"></a> | <a><img src="https://img.shields.io/badge/38-0F766E?style=flat-square" alt="38"></a> |
+| [**Private Collaborative Edge Inference via Over-the-Air Computation**](https://arxiv.org/abs/2407.21151) | IEEE TMLCN | Enables collaborative multi-device edge inference over a shared wireless channel while protecting device models and inputs via over-the-air superposition. | [![arXiv](https://img.shields.io/badge/arXiv-991B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2407.21151) [![PDF](https://img.shields.io/badge/PDF-7F1D1D?style=flat-square&logo=readthedocs&logoColor=white)](https://arxiv.org/pdf/2407.21151) | <a><img src="https://img.shields.io/badge/2025-111827?style=flat-square" alt="2025"></a> | <a><img src="https://img.shields.io/badge/23-0F766E?style=flat-square" alt="23"></a> |
+
+### Over-the-Air Federated Learning (AirFL)
+
+| Paper | Venue | Focus | Links | Year | Cites |
+| :--- | :---: | :--- | :--- | :---: | :---: |
+| [**Federated Learning via Over-the-Air Computation**](https://arxiv.org/abs/1812.11750) | IEEE TWC | Formulates joint device selection and receive beamforming for fast global model aggregation via over-the-air computation. | [![arXiv](https://img.shields.io/badge/arXiv-991B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/1812.11750) [![PDF](https://img.shields.io/badge/PDF-7F1D1D?style=flat-square&logo=readthedocs&logoColor=white)](https://arxiv.org/pdf/1812.11750) | <a><img src="https://img.shields.io/badge/2020-111827?style=flat-square" alt="2020"></a> | <a><img src="https://img.shields.io/badge/1.3k-0F766E?style=flat-square" alt="1.3k"></a> |
+| [**Broadband Analog Aggregation for Low-Latency Federated Edge Learning**](https://arxiv.org/abs/1812.11494) | IEEE TWC | Introduces broadband analog aggregation across OFDM subcarriers with truncated channel inversion to cut federated edge learning latency. | [![arXiv](https://img.shields.io/badge/arXiv-991B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/1812.11494) [![PDF](https://img.shields.io/badge/PDF-7F1D1D?style=flat-square&logo=readthedocs&logoColor=white)](https://arxiv.org/pdf/1812.11494) | <a><img src="https://img.shields.io/badge/2019-111827?style=flat-square" alt="2019"></a> | <a><img src="https://img.shields.io/badge/934-0F766E?style=flat-square" alt="934"></a> |
+| [**Edge Federated Learning via Unit-Modulus Over-The-Air Computation**](https://arxiv.org/abs/2101.12051) | IEEE TCOM | Uses unit-modulus wireless transmission and phase alignment to aggregate federated gradients without channel amplitude inversion. | [![arXiv](https://img.shields.io/badge/arXiv-991B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2101.12051) [![PDF](https://img.shields.io/badge/PDF-7F1D1D?style=flat-square&logo=readthedocs&logoColor=white)](https://arxiv.org/pdf/2101.12051) | <a><img src="https://img.shields.io/badge/2022-111827?style=flat-square" alt="2022"></a> | <a><img src="https://img.shields.io/badge/70-0F766E?style=flat-square" alt="70"></a> |
+| [**Federated Learning via Over-the-Air Computation With Statistical Channel State Information**](https://doi.org/10.1109/twc.2022.3175887) | IEEE TWC | Optimizes AirComp federated learning using only statistical CSI to lower channel estimation overhead. | [![DOI](https://img.shields.io/badge/DOI-991B1B?style=flat-square&logo=doi&logoColor=white)](https://doi.org/10.1109/twc.2022.3175887) | <a><img src="https://img.shields.io/badge/2022-111827?style=flat-square" alt="2022"></a> | <a><img src="https://img.shields.io/badge/52-0F766E?style=flat-square" alt="52"></a> |
+
+### Power Control, MIMO, RIS & Scaling Laws
+
+| Paper | Venue | Focus | Links | Year | Cites |
+| :--- | :---: | :--- | :--- | :---: | :---: |
+| [**MIMO Over-the-Air Computation for High-Mobility Multimodal Sensing**](https://arxiv.org/abs/1803.11129) | IEEE IoT-J | Designs spatial MIMO beamforming and equalization for simultaneous multimodal sensor fusion over the air. | [![arXiv](https://img.shields.io/badge/arXiv-991B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/1803.11129) [![PDF](https://img.shields.io/badge/PDF-7F1D1D?style=flat-square&logo=readthedocs&logoColor=white)](https://arxiv.org/pdf/1803.11129) | <a><img src="https://img.shields.io/badge/2018-111827?style=flat-square" alt="2018"></a> | <a><img src="https://img.shields.io/badge/309-0F766E?style=flat-square" alt="309"></a> |
+| [**Optimized Power Control for Over-the-Air Computation in Fading Channels**](https://arxiv.org/abs/1906.06858) | IEEE TWC | Derives optimal transmit power control and receive scaling policies minimizing AirComp mean-squared error under fading. | [![arXiv](https://img.shields.io/badge/arXiv-991B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/1906.06858) [![PDF](https://img.shields.io/badge/PDF-7F1D1D?style=flat-square&logo=readthedocs&logoColor=white)](https://arxiv.org/pdf/1906.06858) | <a><img src="https://img.shields.io/badge/2020-111827?style=flat-square" alt="2020"></a> | <a><img src="https://img.shields.io/badge/296-0F766E?style=flat-square" alt="296"></a> |
+| [**Over-the-Air Computation Systems: Optimization, Analysis and Scaling Laws**](https://arxiv.org/abs/1909.00329) | IEEE TWC | Analyzes computation MSE optimization and asymptotic device-scaling laws for wireless over-the-air computation systems. | [![arXiv](https://img.shields.io/badge/arXiv-991B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/1909.00329) [![PDF](https://img.shields.io/badge/PDF-7F1D1D?style=flat-square&logo=readthedocs&logoColor=white)](https://arxiv.org/pdf/1909.00329) | <a><img src="https://img.shields.io/badge/2020-111827?style=flat-square" alt="2020"></a> | <a><img src="https://img.shields.io/badge/293-0F766E?style=flat-square" alt="293"></a> |
+| [**Combating Interference for Over-the-Air Federated Learning: A Statistical Approach via RIS**](https://arxiv.org/abs/2501.16081) | IEEE Transactions on Signal Processing | Uses reconfigurable intelligent surfaces with statistical channel knowledge to suppress interference in over-the-air federated learning. | [![arXiv](https://img.shields.io/badge/arXiv-991B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2501.16081) [![PDF](https://img.shields.io/badge/PDF-7F1D1D?style=flat-square&logo=readthedocs&logoColor=white)](https://arxiv.org/pdf/2501.16081) | <a><img src="https://img.shields.io/badge/2025-111827?style=flat-square" alt="2025"></a> | <a><img src="https://img.shields.io/badge/75-0F766E?style=flat-square" alt="75"></a> |
+
+## Open-Source Repositories
+
+Official paper implementations and core open-source libraries ordered by GitHub stars within each subsection.
+
+### Paper Implementations
+
+| Repository | Paper | Focus | Stars |
+| :--- | :--- | :--- | :---: |
+| [**Sijing129/ISCC-FL**](https://github.com/Sijing129/ISCC-FL) |  | Code for Integrated Sensing, Communication, and Computation in Over-the-Air Federated Edge Learning. | <a><img src="https://img.shields.io/badge/%E2%98%85-40-0F766E?style=flat-square&labelColor=111827" alt="★ 40"></a> |
+| [**hku-icl/MisAlignedOAC**](https://github.com/hku-icl/MisAlignedOAC) |  | Official code for Federated Edge Learning with Misaligned Over-The-Air Computation. | <a><img src="https://img.shields.io/badge/%E2%98%85-28-0F766E?style=flat-square&labelColor=111827" alt="★ 28"></a> |
+| [**goldenBill/Byzantine_AirComp**](https://github.com/goldenBill/Byzantine_AirComp) |  | Official code for Byzantine-Resilient Federated Machine Learning via Over-the-Air Computation. | <a><img src="https://img.shields.io/badge/%E2%98%85-26-0F766E?style=flat-square&labelColor=111827" alt="★ 26"></a> |
+| [**liqiao19/MD-AirComp**](https://github.com/liqiao19/MD-AirComp) |  | Code for Massive Digital Over-the-Air Computation for Communication-Efficient Federated Edge Learning. | <a><img src="https://img.shields.io/badge/%E2%98%85-25-0F766E?style=flat-square&labelColor=111827" alt="★ 25"></a> |
+| [**henrikhellstrom93/CoMAC-FL**](https://github.com/henrikhellstrom93/CoMAC-FL) |  | Simulation code for Federated Learning with Over-the-Air Computation. | <a><img src="https://img.shields.io/badge/%E2%98%85-11-0F766E?style=flat-square&labelColor=111827" alt="★ 11"></a> |
+| [**selimfirat/oac-based-private-ensembles**](https://github.com/selimfirat/oac-based-private-ensembles) | [AirComp-Ensemble](https://arxiv.org/abs/2202.03129) | Aggregates ensemble predictions from multiple wireless edge devices over the air while concealing individual model outputs. | <a><img src="https://img.shields.io/badge/%E2%98%85-3-0F766E?style=flat-square&labelColor=111827" alt="★ 3"></a> |
+
+### Simulation Toolkits
+
+| Repository | Description | Stars |
+| :--- | :--- | :---: |
+| [**ipc-lab/kaira**](https://github.com/ipc-lab/kaira) | PyTorch-based toolkit for simulating wireless channels and physical-layer machine learning systems. | <a><img src="https://img.shields.io/badge/%E2%98%85-63-0F766E?style=flat-square&labelColor=111827" alt="★ 63"></a> |
+
+## Scope and Inclusion Criteria
+
+Included entries directly study at least one of the following areas:
+- Over-the-air computation (AirComp) exploiting wireless waveform superposition for distributed function computation
+- Over-the-air federated learning, analog aggregation, and Byzantine-resilient or misaligned AirFL
+- Collaborative edge inference, ensemble inference, and physical-layer privacy via AirComp
+- Power control, MIMO beamforming, RIS assistance, and scaling laws for AirComp systems
+
+General edge AI or federated learning papers using purely orthogonal digital communication without over-the-air waveform superposition are excluded.
+
+## FAQ
+
+**What is Over-the-Air Computation (AirComp)?**  
+AirComp exploits the waveform superposition property of wireless multiple-access channels to compute nomographic functions such as sums or averages directly in the air, reducing communication latency.
+
+**How is AirComp used in edge inference and federated learning?**  
+In federated learning, devices transmit model updates simultaneously for analog aggregation; in collaborative edge inference, devices superpose logits or feature representations over the air while preserving model or data privacy.
+
+**Where can AI agents and scripts access machine-readable data?**  
+Use llms.txt for an agent index, llms-full.txt for a single-file badge-free Markdown digest, catalog.jsonld for Schema.org linked data, papers.json and repos.json for JSON arrays, or papers.bib for BibTeX.
+
+## Data Files & AI Agents
+
+- [`llms.txt`](./llms.txt): Concise index following the `llmstxt.org` specification for AI agents and RAG pipelines.
+- [`llms-full.txt`](./llms-full.txt): Complete, badge-free single-file Markdown digest of every paper, repository, benchmark, and FAQ.
+- [`catalog.jsonld`](./catalog.jsonld): Schema.org JSON-LD graph (`Dataset`, `ScholarlyArticle`, `SoftwareSourceCode`, `FAQPage`).
+- [`papers.json`](./papers.json): Machine-readable metadata for all papers (title, authors, year, OpenAlex citation count, venue, arXiv ID, DOI, code URL, category, and summary).
+- [`repos.json`](./repos.json): Machine-readable metadata for all open-source repositories (slug, URL, GitHub star count, category, and description).
+- [`papers.bib`](./papers.bib): BibTeX entries ready for LaTeX, Zotero, or JabRef.
+
+## Updates
+
+Citation counts (OpenAlex), repository star counts (GitHub), and newly published implementations are refreshed automatically on a recurring schedule, with structural and link integrity verified via `scripts/validate_catalog.py`.
+
+## Contributing
+
+To suggest a missing paper, implementation, or correction, open an issue or pull request following [`CONTRIBUTING.md`](./CONTRIBUTING.md).
+
+## License
+
+This repository is dedicated to the public domain under [CC0 1.0 Universal](./LICENSE).
