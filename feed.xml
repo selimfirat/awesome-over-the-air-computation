@@ -5,7 +5,7 @@
   <link href="https://raw.githubusercontent.com/selimfirat/awesome-over-the-air-computation/main/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://github.com/selimfirat/awesome-over-the-air-computation" rel="alternate" type="text/html"/>
   <id>https://github.com/selimfirat/awesome-over-the-air-computation/feed.xml</id>
-  <updated>2026-12-14T20:06:42Z</updated>
+  <updated>2026-12-14T20:09:00Z</updated>
   <entry>
     <title>Combating Interference for Over-the-Air Federated Learning: A Statistical Approach via RIS</title>
     <link href="https://doi.org/10.1109/tsp.2025.3536023" rel="alternate"/>
@@ -21,7 +21,7 @@
     <id>https://github.com/selimfirat/awesome-over-the-air-computation#arxiv:2508.15185</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Over-the-Air Federated Learning (AirFL)"/>
-    <summary>Jointly optimizes radar sensing waveforms and analog over-the-air gradient aggregation beams for dual-functional federated edge learning. Venue: IEEE Transactions on Wireless Communications (2025) | Citations: 64 | Code: https://github.com/alipourkarimi/ISAC_LLM</summary>
+    <summary>Jointly optimizes radar sensing waveforms and analog over-the-air gradient aggregation beams for dual-functional federated edge learning. Venue: IEEE Transactions on Wireless Communications (2025) | Citations: 64 | Code: https://github.com/Sijing129/ISCC-FL</summary>
     <author><name>Dingzhu Wen, Sijing Xie, Xiaowen Cao, Yuanhao Cui, Jie Xu et al.</name></author>
   </entry>
   <entry>

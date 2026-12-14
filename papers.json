@@ -196,7 +196,7 @@
     "doi": "10.1109/twc.2025.3598997",
     "url": "https://doi.org/10.1109/twc.2025.3598997",
     "pdf_url": "https://arxiv.org/pdf/2508.15185",
-    "code_url": "https://github.com/alipourkarimi/ISAC_LLM",
+    "code_url": "https://github.com/Sijing129/ISCC-FL",
     "category": "Over-the-Air Federated Learning (AirFL)",
     "summary": "Jointly optimizes radar sensing waveforms and analog over-the-air gradient aggregation beams for dual-functional federated edge learning.",
     "date_added": "2026-12-14",

@@ -264,7 +264,7 @@
       "sameAs": "https://doi.org/10.1109/twc.2025.3598997",
       "identifier": "https://doi.org/10.1109/twc.2025.3598997",
       "publication": "IEEE Transactions on Wireless Communications",
-      "codeRepository": "https://github.com/alipourkarimi/ISAC_LLM"
+      "codeRepository": "https://github.com/Sijing129/ISCC-FL"
     },
     {
       "@type": "ScholarlyArticle",
@@ -663,20 +663,6 @@
     {
       "@type": "SoftwareSourceCode",
       "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#repo-8",
-      "name": "alipourkarimi/ISAC_LLM",
-      "codeRepository": "https://github.com/alipourkarimi/ISAC_LLM",
-      "url": "https://github.com/alipourkarimi/ISAC_LLM",
-      "applicationCategory": "Paper Implementations",
-      "description": "Jointly optimizes radar sensing waveforms and analog over-the-air gradient aggregation beams for dual-functional federated edge learning.",
-      "interactionStatistic": {
-        "@type": "InteractionCounter",
-        "interactionType": "https://schema.org/LikeAction",
-        "userInteractionCount": 2
-      }
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#repo-9",
       "name": "NVlabs/sionna",
       "codeRepository": "https://github.com/NVlabs/sionna",
       "url": "https://github.com/NVlabs/sionna",
@@ -690,7 +676,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#repo-10",
+      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#repo-9",
       "name": "ipc-lab/kaira",
       "codeRepository": "https://github.com/ipc-lab/kaira",
       "url": "https://github.com/ipc-lab/kaira",
@@ -704,7 +690,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#repo-11",
+      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#repo-10",
       "name": "henrikhellstrom93/CoMAC-FL",
       "codeRepository": "https://github.com/henrikhellstrom93/CoMAC-FL",
       "url": "https://github.com/henrikhellstrom93/CoMAC-FL",

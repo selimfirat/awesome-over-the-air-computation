@@ -1,6 +1,6 @@
 # Awesome Over-the-Air Computation
 
-> Curated research papers, benchmarks, and open-source repositories on Over-the-Air Computation (AirComp) for wireless edge AI. Maintained at https://github.com/selimfirat/awesome-over-the-air-computation (22 papers, 11 open-source repositories; updated 2026-12-14).
+> Curated research papers, benchmarks, and open-source repositories on Over-the-Air Computation (AirComp) for wireless edge AI. Maintained at https://github.com/selimfirat/awesome-over-the-air-computation (22 papers, 10 open-source repositories; updated 2026-12-14).
 
 ## Machine-Readable Endpoints
 

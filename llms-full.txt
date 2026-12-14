@@ -2,7 +2,7 @@
 
 Repository: https://github.com/selimfirat/awesome-over-the-air-computation
 Last Updated: 2026-12-14
-Counts: 22 papers, 11 open-source repositories
+Counts: 22 papers, 10 open-source repositories
 Topics: over-the-air-computation, aircomp, federated-learning, edge-inference, wireless-communications, physical-layer-privacy, mimo, ris, awesome-list, machine-learning, research-papers, llms-txt, 6g
 
 Curated research papers, benchmarks, and open-source repositories on Over-the-Air Computation (AirComp) for wireless edge AI.
@@ -61,7 +61,7 @@ Curated research papers, benchmarks, and open-source repositories on Over-the-Ai
 - Year: 2025 | Venue: IEEE Transactions on Wireless Communications | Citations: 64 | arXiv: 2508.15185 | DOI: 10.1109/twc.2025.3598997 | Added: 2026-12-14
 - Paper URL: https://doi.org/10.1109/twc.2025.3598997
 - PDF URL: https://arxiv.org/pdf/2508.15185
-- Code URL: https://github.com/alipourkarimi/ISAC_LLM
+- Code URL: https://github.com/Sijing129/ISCC-FL
 - Summary: Jointly optimizes radar sensing waveforms and analog over-the-air gradient aggregation beams for dual-functional federated edge learning.
 
 ### Federated Learning via Over-the-Air Computation With Statistical Channel State Information
@@ -163,7 +163,6 @@ Curated research papers, benchmarks, and open-source repositories on Over-the-Ai
 - henrikhellstrom93/CoMAC-FL (henrikhellstrom93/CoMAC-FL) | Stars: 11 | Category: Simulation Toolkits | URL: https://github.com/henrikhellstrom93/CoMAC-FL | Simulation code for Federated Learning with Over-the-Air Computation.
 - ipc-lab/collaborative-inference-oac (ipc-lab/collaborative-inference-oac) | Stars: 7 | Category: Paper Implementations | URL: https://github.com/ipc-lab/collaborative-inference-oac | Official code for Private Collaborative Edge Inference via Over-the-Air Computation (IEEE TMLCN 2025).
 - selimfirat/oac-based-private-ensembles (selimfirat/oac-based-private-ensembles) | Stars: 3 | Category: Paper Implementations | URL: https://github.com/selimfirat/oac-based-private-ensembles | Official source code for Over-the-Air Ensemble Inference with Model Privacy (IEEE ISIT 2022).
-- alipourkarimi/ISAC_LLM (alipourkarimi/ISAC_LLM) | Stars: 2 | Category: Paper Implementations | URL: https://github.com/alipourkarimi/ISAC_LLM | Jointly optimizes radar sensing waveforms and analog over-the-air gradient aggregation beams for dual-functional federated edge learning.
 
 ## Datasets & Benchmarks
 
