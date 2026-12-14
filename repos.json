@@ -77,6 +77,17 @@
     "description": "Official source code for Over-the-Air Ensemble Inference with Model Privacy (IEEE ISIT 2022)."
   },
   {
+    "slug": "alipourkarimi/ISAC_LLM",
+    "url": "https://github.com/alipourkarimi/ISAC_LLM",
+    "stars": 2,
+    "stars_human": "2",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2508.15185",
+    "paper_name": "ISCC-AirFL",
+    "paper_url": "https://arxiv.org/abs/2508.15185",
+    "description": "Jointly optimizes radar sensing waveforms and analog over-the-air gradient aggregation beams for dual-functional federated edge learning."
+  },
+  {
     "slug": "NVlabs/sionna",
     "url": "https://github.com/NVlabs/sionna",
     "stars": 1752,

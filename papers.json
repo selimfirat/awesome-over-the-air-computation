@@ -46,6 +46,32 @@
     "is_core_seed": true
   },
   {
+    "key": "arxiv:2503.18284",
+    "short_name": "Zero-Trust Byzantine AirFL",
+    "title": "Byzantine-Resilient Over-the-Air Federated Learning Under Zero-Trust Architecture",
+    "authors": [
+      "Jiacheng Yao",
+      "Wei Shi",
+      "Wei Xu",
+      "Zhaohui Yang",
+      "Arnold Lee Swindlehurst",
+      "Dusit Tao Niyato"
+    ],
+    "year": 2025,
+    "citations": 23,
+    "citations_per_year": 11.5,
+    "venue": "IEEE Journal on Selected Areas in Communications",
+    "arxiv_id": "2503.18284",
+    "doi": "10.1109/jsac.2025.3560046",
+    "url": "https://arxiv.org/abs/2503.18284",
+    "pdf_url": "https://arxiv.org/pdf/2503.18284",
+    "code_url": "",
+    "category": "Over-the-Air Edge Inference & Privacy",
+    "summary": "Combines physical-layer authentication with robust analog aggregation to mitigate Byzantine poisoning attacks in over-the-air federated learning.",
+    "date_added": "2026-12-14",
+    "is_core_seed": false
+  },
+  {
     "key": "arxiv:2407.21151",
     "short_name": "Private-AirComp-Inference",
     "title": "Private Collaborative Edge Inference via Over-the-Air Computation",
@@ -190,6 +216,33 @@
     "summary": "Uses unit-modulus wireless transmission and phase alignment to aggregate federated gradients without channel amplitude inversion.",
     "date_added": "2026-12-14",
     "is_core_seed": true
+  },
+  {
+    "key": "arxiv:2508.15185",
+    "short_name": "ISCC-AirFL",
+    "title": "Integrated Sensing, Communication, and Computation for Over-the-Air Federated Edge Learning",
+    "authors": [
+      "Dingzhu Wen",
+      "Sijing Xie",
+      "Xiaowen Cao",
+      "Yuanhao Cui",
+      "Jie Xu",
+      "Yuanming Shi",
+      "Shuguang Robert Cui"
+    ],
+    "year": 2025,
+    "citations": 64,
+    "citations_per_year": 32.0,
+    "venue": "IEEE Transactions on Wireless Communications",
+    "arxiv_id": "2508.15185",
+    "doi": "10.1109/twc.2025.3598997",
+    "url": "https://arxiv.org/abs/2508.15185",
+    "pdf_url": "https://arxiv.org/pdf/2508.15185",
+    "code_url": "https://github.com/alipourkarimi/ISAC_LLM",
+    "category": "Over-the-Air Federated Learning (AirFL)",
+    "summary": "Jointly optimizes radar sensing waveforms and analog over-the-air gradient aggregation beams for dual-functional federated edge learning.",
+    "date_added": "2026-12-14",
+    "is_core_seed": false
   },
   {
     "key": "doi:10.1109/twc.2025.3598997",
@@ -476,5 +529,28 @@
     "summary": "Combines receive antenna selection with beamforming design to reduce hardware overhead and aggregation error in massive MIMO AirFL.",
     "date_added": "2026-12-14",
     "is_core_seed": true
+  },
+  {
+    "key": "arxiv:2404.07121",
+    "short_name": "Bit-Slicing Digital AirComp",
+    "title": "Digital Over-the-Air Computation: Achieving High Reliability via Bit-Slicing",
+    "authors": [
+      "Jiawei Liu",
+      "Yi Gong",
+      "Kaibin Huang"
+    ],
+    "year": 2025,
+    "citations": 35,
+    "citations_per_year": 17.5,
+    "venue": "IEEE Transactions on Wireless Communications",
+    "arxiv_id": "2404.07121",
+    "doi": "10.1109/twc.2025.3540455",
+    "url": "https://arxiv.org/abs/2404.07121",
+    "pdf_url": "https://arxiv.org/pdf/2404.07121",
+    "code_url": "",
+    "category": "Power Control, MIMO, RIS & Scaling Laws",
+    "summary": "Decomposes quantized local values into bit slices transmitted over orthogonal digital constellations to improve AirComp reliability.",
+    "date_added": "2026-12-14",
+    "is_core_seed": false
   }
 ]

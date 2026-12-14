@@ -1,6 +1,6 @@
 # Awesome Over-the-Air Computation
 
-> Curated research papers, benchmarks, and open-source repositories on Over-the-Air Computation (AirComp) for wireless edge AI. Maintained at https://github.com/selimfirat/awesome-over-the-air-computation (20 papers, 10 open-source repositories; updated 2026-12-14).
+> Curated research papers, benchmarks, and open-source repositories on Over-the-Air Computation (AirComp) for wireless edge AI. Maintained at https://github.com/selimfirat/awesome-over-the-air-computation (23 papers, 11 open-source repositories; updated 2026-12-14).
 
 ## Machine-Readable Endpoints
 
@@ -9,13 +9,14 @@
 - [Repositories JSON (repos.json)](https://raw.githubusercontent.com/selimfirat/awesome-over-the-air-computation/main/repos.json): Structured JSON array of official implementations and ecosystem frameworks with GitHub star counts.
 - [Schema.org Linked Data (catalog.jsonld)](https://raw.githubusercontent.com/selimfirat/awesome-over-the-air-computation/main/catalog.jsonld): JSON-LD graph with Dataset, ScholarlyArticle, SoftwareSourceCode, and FAQPage entities.
 - [BibTeX Bibliography (papers.bib)](https://raw.githubusercontent.com/selimfirat/awesome-over-the-air-computation/main/papers.bib): Ready-to-cite BibTeX entries for all curated papers.
+- [Atom Feed (feed.xml)](https://raw.githubusercontent.com/selimfirat/awesome-over-the-air-computation/main/feed.xml): RFC 4287 Atom feed of newly added papers.
 - [Human-Readable Catalog (README.md)](https://github.com/selimfirat/awesome-over-the-air-computation): Categorized tables with badges and navigation.
 
 ## Taxonomy & Scope
 
-- **Over-the-Air Edge Inference & Privacy**: 3 papers
-- **Over-the-Air Federated Learning (AirFL)**: 10 papers
-- **Power Control, MIMO, RIS & Scaling Laws**: 7 papers
+- **Over-the-Air Edge Inference & Privacy**: 4 papers
+- **Over-the-Air Federated Learning (AirFL)**: 11 papers
+- **Power Control, MIMO, RIS & Scaling Laws**: 8 papers
 
 Inclusion criteria:
 - Over-the-air computation (AirComp) exploiting wireless waveform superposition for distributed function computation
