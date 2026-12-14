@@ -85,8 +85,8 @@ Curated research papers, benchmarks, and open-source repositories on Over-the-Ai
 - goldenBill/Byzantine_AirComp (goldenBill/Byzantine_AirComp) | Stars: 26 | Category: Paper Implementations | URL: https://github.com/goldenBill/Byzantine_AirComp | Official code for Byzantine-Resilient Federated Machine Learning via Over-the-Air Computation.
 - liqiao19/MD-AirComp (liqiao19/MD-AirComp) | Stars: 25 | Category: Paper Implementations | URL: https://github.com/liqiao19/MD-AirComp | Code for Massive Digital Over-the-Air Computation for Communication-Efficient Federated Edge Learning.
 - henrikhellstrom93/CoMAC-FL (henrikhellstrom93/CoMAC-FL) | Stars: 11 | Category: Paper Implementations | URL: https://github.com/henrikhellstrom93/CoMAC-FL | Simulation code for Federated Learning with Over-the-Air Computation.
-- ipc-lab/collaborative-inference-oac (ipc-lab/collaborative-inference-oac) | Stars: 7 | Category: Paper Implementations | URL: https://github.com/ipc-lab/collaborative-inference-oac | Enables collaborative multi-device edge inference over a shared wireless channel while protecting device models and inputs via over-the-air superposition.
-- selimfirat/oac-based-private-ensembles (selimfirat/oac-based-private-ensembles) | Stars: 3 | Category: Paper Implementations | URL: https://github.com/selimfirat/oac-based-private-ensembles | Aggregates ensemble predictions from multiple wireless edge devices over the air while concealing individual model outputs.
+- ipc-lab/collaborative-inference-oac (ipc-lab/collaborative-inference-oac) | Stars: 7 | Category: Paper Implementations | URL: https://github.com/ipc-lab/collaborative-inference-oac | Official code for Private Collaborative Edge Inference via Over-the-Air Computation (IEEE TMLCN 2025).
+- selimfirat/oac-based-private-ensembles (selimfirat/oac-based-private-ensembles) | Stars: 3 | Category: Paper Implementations | URL: https://github.com/selimfirat/oac-based-private-ensembles | Official source code for Over-the-Air Ensemble Inference with Model Privacy (IEEE ISIT 2022).
 
 ## Frequently Asked Questions
 

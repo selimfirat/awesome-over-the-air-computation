@@ -397,7 +397,7 @@
       "codeRepository": "https://github.com/ipc-lab/collaborative-inference-oac",
       "url": "https://github.com/ipc-lab/collaborative-inference-oac",
       "applicationCategory": "Paper Implementations",
-      "description": "Enables collaborative multi-device edge inference over a shared wireless channel while protecting device models and inputs via over-the-air superposition.",
+      "description": "Official code for Private Collaborative Edge Inference via Over-the-Air Computation (IEEE TMLCN 2025).",
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",
@@ -411,7 +411,7 @@
       "codeRepository": "https://github.com/selimfirat/oac-based-private-ensembles",
       "url": "https://github.com/selimfirat/oac-based-private-ensembles",
       "applicationCategory": "Paper Implementations",
-      "description": "Aggregates ensemble predictions from multiple wireless edge devices over the air while concealing individual model outputs.",
+      "description": "Official source code for Over-the-Air Ensemble Inference with Model Privacy (IEEE ISIT 2022).",
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",

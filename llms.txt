@@ -46,8 +46,8 @@ Inclusion criteria:
 - [goldenBill/Byzantine_AirComp](https://github.com/goldenBill/Byzantine_AirComp) (26 stars, Paper Implementations): Official code for Byzantine-Resilient Federated Machine Learning via Over-the-Air Computation.
 - [liqiao19/MD-AirComp](https://github.com/liqiao19/MD-AirComp) (25 stars, Paper Implementations): Code for Massive Digital Over-the-Air Computation for Communication-Efficient Federated Edge Learning.
 - [henrikhellstrom93/CoMAC-FL](https://github.com/henrikhellstrom93/CoMAC-FL) (11 stars, Paper Implementations): Simulation code for Federated Learning with Over-the-Air Computation.
-- [ipc-lab/collaborative-inference-oac](https://github.com/ipc-lab/collaborative-inference-oac) (7 stars, Paper Implementations): Enables collaborative multi-device edge inference over a shared wireless channel while protecting device models and inputs via over-the-air superposition.
-- [selimfirat/oac-based-private-ensembles](https://github.com/selimfirat/oac-based-private-ensembles) (3 stars, Paper Implementations): Aggregates ensemble predictions from multiple wireless edge devices over the air while concealing individual model outputs.
+- [ipc-lab/collaborative-inference-oac](https://github.com/ipc-lab/collaborative-inference-oac) (7 stars, Paper Implementations): Official code for Private Collaborative Edge Inference via Over-the-Air Computation (IEEE TMLCN 2025).
+- [selimfirat/oac-based-private-ensembles](https://github.com/selimfirat/oac-based-private-ensembles) (3 stars, Paper Implementations): Official source code for Over-the-Air Ensemble Inference with Model Privacy (IEEE ISIT 2022).
 
 ## Key Questions
 
