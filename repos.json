@@ -7,8 +7,9 @@
     "category": "Paper Implementations",
     "paper_key": "arxiv:2101.12051",
     "paper_name": "UM-AirFL",
-    "paper_url": "https://arxiv.org/abs/2101.12051",
-    "description": "Uses unit-modulus wireless transmission and phase alignment to aggregate federated gradients without channel amplitude inversion."
+    "paper_url": "https://doi.org/10.1109/tcomm.2022.3153488",
+    "description": "Uses unit-modulus wireless transmission and phase alignment to aggregate federated gradients without channel amplitude inversion.",
+    "star_delta": 0
   },
   {
     "slug": "Sijing129/ISCC-FL",
@@ -18,8 +19,9 @@
     "category": "Paper Implementations",
     "paper_key": "doi:10.1109/twc.2025.3598997",
     "paper_name": "ISCC-FL",
-    "paper_url": "https://doi.org/10.1109/TWC.2025.3598997",
-    "description": "Code for Integrated Sensing, Communication, and Computation in Over-the-Air Federated Edge Learning."
+    "paper_url": "https://doi.org/10.1109/twc.2025.3598997",
+    "description": "Code for Integrated Sensing, Communication, and Computation in Over-the-Air Federated Edge Learning.",
+    "star_delta": 0
   },
   {
     "slug": "hku-icl/MisAlignedOAC",
@@ -29,8 +31,9 @@
     "category": "Paper Implementations",
     "paper_key": "arxiv:2102.13604",
     "paper_name": "MisAlignedOAC",
-    "paper_url": "https://arxiv.org/abs/2102.13604",
-    "description": "Official code for Federated Edge Learning with Misaligned Over-The-Air Computation."
+    "paper_url": "https://doi.org/10.1109/spawc51858.2021.9593155",
+    "description": "Official code for Federated Edge Learning with Misaligned Over-The-Air Computation.",
+    "star_delta": 0
   },
   {
     "slug": "goldenBill/Byzantine_AirComp",
@@ -40,8 +43,9 @@
     "category": "Paper Implementations",
     "paper_key": "arxiv:2105.10883",
     "paper_name": "Byzantine_AirComp",
-    "paper_url": "https://arxiv.org/abs/2105.10883",
-    "description": "Official code for Byzantine-Resilient Federated Machine Learning via Over-the-Air Computation."
+    "paper_url": "https://doi.org/10.1109/iccworkshops50388.2021.9473694",
+    "description": "Official code for Byzantine-Resilient Federated Machine Learning via Over-the-Air Computation.",
+    "star_delta": 0
   },
   {
     "slug": "liqiao19/MD-AirComp",
@@ -51,8 +55,9 @@
     "category": "Paper Implementations",
     "paper_key": "arxiv:2405.15969",
     "paper_name": "MD-AirComp",
-    "paper_url": "https://arxiv.org/abs/2405.15969",
-    "description": "Code for Massive Digital Over-the-Air Computation for Communication-Efficient Federated Edge Learning."
+    "paper_url": "https://doi.org/10.1109/jsac.2024.3431572",
+    "description": "Code for Massive Digital Over-the-Air Computation for Communication-Efficient Federated Edge Learning.",
+    "star_delta": 0
   },
   {
     "slug": "ipc-lab/collaborative-inference-oac",
@@ -62,8 +67,9 @@
     "category": "Paper Implementations",
     "paper_key": "arxiv:2407.21151",
     "paper_name": "Private-AirComp-Inference",
-    "paper_url": "https://arxiv.org/abs/2407.21151",
-    "description": "Official code for Private Collaborative Edge Inference via Over-the-Air Computation (IEEE TMLCN 2025)."
+    "paper_url": "https://doi.org/10.1109/tmlcn.2025.3526551",
+    "description": "Official code for Private Collaborative Edge Inference via Over-the-Air Computation (IEEE TMLCN 2025).",
+    "star_delta": 0
   },
   {
     "slug": "selimfirat/oac-based-private-ensembles",
@@ -73,8 +79,9 @@
     "category": "Paper Implementations",
     "paper_key": "arxiv:2202.03129",
     "paper_name": "AirComp-Ensemble",
-    "paper_url": "https://arxiv.org/abs/2202.03129",
-    "description": "Official source code for Over-the-Air Ensemble Inference with Model Privacy (IEEE ISIT 2022)."
+    "paper_url": "https://doi.org/10.1109/isit50566.2022.9834591",
+    "description": "Official source code for Over-the-Air Ensemble Inference with Model Privacy (IEEE ISIT 2022).",
+    "star_delta": 0
   },
   {
     "slug": "alipourkarimi/ISAC_LLM",
@@ -84,8 +91,9 @@
     "category": "Paper Implementations",
     "paper_key": "arxiv:2508.15185",
     "paper_name": "ISCC-AirFL",
-    "paper_url": "https://arxiv.org/abs/2508.15185",
-    "description": "Jointly optimizes radar sensing waveforms and analog over-the-air gradient aggregation beams for dual-functional federated edge learning."
+    "paper_url": "https://doi.org/10.1109/twc.2025.3598997",
+    "description": "Jointly optimizes radar sensing waveforms and analog over-the-air gradient aggregation beams for dual-functional federated edge learning.",
+    "star_delta": 0
   },
   {
     "slug": "NVlabs/sionna",
@@ -96,7 +104,8 @@
     "paper_key": null,
     "paper_name": "",
     "paper_url": "",
-    "description": "GPU-accelerated open-source library for physical-layer wireless communication research."
+    "description": "GPU-accelerated open-source library for physical-layer wireless communication research.",
+    "star_delta": 0
   },
   {
     "slug": "ipc-lab/kaira",
@@ -107,7 +116,8 @@
     "paper_key": null,
     "paper_name": "",
     "paper_url": "",
-    "description": "PyTorch-based toolkit for simulating wireless channels and physical-layer machine learning systems."
+    "description": "PyTorch-based toolkit for simulating wireless channels and physical-layer machine learning systems.",
+    "star_delta": 0
   },
   {
     "slug": "henrikhellstrom93/CoMAC-FL",
@@ -118,6 +128,7 @@
     "paper_key": null,
     "paper_name": "",
     "paper_url": "",
-    "description": "Simulation code for Federated Learning with Over-the-Air Computation."
+    "description": "Simulation code for Federated Learning with Over-the-Air Computation.",
+    "star_delta": 0
   }
 ]

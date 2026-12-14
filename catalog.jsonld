@@ -109,8 +109,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 41
       },
-      "url": "https://arxiv.org/abs/2305.05933",
-      "sameAs": "https://arxiv.org/abs/2305.05933",
+      "url": "https://doi.org/10.1109/twc.2024.3368197",
+      "sameAs": "https://doi.org/10.1109/twc.2024.3368197",
       "identifier": "https://doi.org/10.1109/twc.2024.3368197",
       "publication": "IEEE Transactions on Wireless Communications"
     },
@@ -130,8 +130,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 38
       },
-      "url": "https://arxiv.org/abs/2202.03129",
-      "sameAs": "https://arxiv.org/abs/2202.03129",
+      "url": "https://doi.org/10.1109/isit50566.2022.9834591",
+      "sameAs": "https://doi.org/10.1109/isit50566.2022.9834591",
       "identifier": "https://doi.org/10.1109/isit50566.2022.9834591",
       "publication": "IEEE International Symposium on Information Theory (ISIT)",
       "codeRepository": "https://github.com/selimfirat/oac-based-private-ensembles"
@@ -152,8 +152,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 23
       },
-      "url": "https://arxiv.org/abs/2503.18284",
-      "sameAs": "https://arxiv.org/abs/2503.18284",
+      "url": "https://doi.org/10.1109/jsac.2025.3560046",
+      "sameAs": "https://doi.org/10.1109/jsac.2025.3560046",
       "identifier": "https://doi.org/10.1109/jsac.2025.3560046",
       "publication": "IEEE Journal on Selected Areas in Communications"
     },
@@ -173,8 +173,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 23
       },
-      "url": "https://arxiv.org/abs/2407.21151",
-      "sameAs": "https://arxiv.org/abs/2407.21151",
+      "url": "https://doi.org/10.1109/tmlcn.2025.3526551",
+      "sameAs": "https://doi.org/10.1109/tmlcn.2025.3526551",
       "identifier": "https://doi.org/10.1109/tmlcn.2025.3526551",
       "publication": "IEEE Transactions on Machine Learning in Communications and Networking",
       "codeRepository": "https://github.com/ipc-lab/collaborative-inference-oac"
@@ -195,8 +195,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 1272
       },
-      "url": "https://arxiv.org/abs/1812.11750",
-      "sameAs": "https://arxiv.org/abs/1812.11750",
+      "url": "https://doi.org/10.1109/twc.2019.2961673",
+      "sameAs": "https://doi.org/10.1109/twc.2019.2961673",
       "identifier": "https://doi.org/10.1109/twc.2019.2961673",
       "publication": "IEEE Transactions on Wireless Communications"
     },
@@ -216,8 +216,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 934
       },
-      "url": "https://arxiv.org/abs/1812.11494",
-      "sameAs": "https://arxiv.org/abs/1812.11494",
+      "url": "https://doi.org/10.1109/twc.2019.2946245",
+      "sameAs": "https://doi.org/10.1109/twc.2019.2946245",
       "identifier": "https://doi.org/10.1109/twc.2019.2946245",
       "publication": "IEEE Transactions on Wireless Communications"
     },
@@ -237,8 +237,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 83
       },
-      "url": "https://arxiv.org/abs/2405.15969",
-      "sameAs": "https://arxiv.org/abs/2405.15969",
+      "url": "https://doi.org/10.1109/jsac.2024.3431572",
+      "sameAs": "https://doi.org/10.1109/jsac.2024.3431572",
       "identifier": "https://doi.org/10.1109/jsac.2024.3431572",
       "publication": "IEEE Journal on Selected Areas in Communications",
       "codeRepository": "https://github.com/liqiao19/MD-AirComp"
@@ -259,8 +259,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 74
       },
-      "url": "https://arxiv.org/abs/2307.00974",
-      "sameAs": "https://arxiv.org/abs/2307.00974",
+      "url": "https://doi.org/10.1016/j.fmre.2024.01.011",
+      "sameAs": "https://doi.org/10.1016/j.fmre.2024.01.011",
       "identifier": "https://doi.org/10.1016/j.fmre.2024.01.011",
       "publication": "Fundamental Research"
     },
@@ -280,8 +280,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 70
       },
-      "url": "https://arxiv.org/abs/2101.12051",
-      "sameAs": "https://arxiv.org/abs/2101.12051",
+      "url": "https://doi.org/10.1109/tcomm.2022.3153488",
+      "sameAs": "https://doi.org/10.1109/tcomm.2022.3153488",
       "identifier": "https://doi.org/10.1109/tcomm.2022.3153488",
       "publication": "IEEE Transactions on Communications",
       "codeRepository": "https://github.com/SIAT-INVS/CarlaFLCAV"
@@ -302,8 +302,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 64
       },
-      "url": "https://arxiv.org/abs/2508.15185",
-      "sameAs": "https://arxiv.org/abs/2508.15185",
+      "url": "https://doi.org/10.1109/twc.2025.3598997",
+      "sameAs": "https://doi.org/10.1109/twc.2025.3598997",
       "identifier": "https://doi.org/10.1109/twc.2025.3598997",
       "publication": "IEEE Transactions on Wireless Communications",
       "codeRepository": "https://github.com/alipourkarimi/ISAC_LLM"
@@ -324,8 +324,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 64
       },
-      "url": "https://doi.org/10.1109/TWC.2025.3598997",
-      "sameAs": "https://doi.org/10.1109/TWC.2025.3598997",
+      "url": "https://doi.org/10.1109/twc.2025.3598997",
+      "sameAs": "https://doi.org/10.1109/twc.2025.3598997",
       "identifier": "https://doi.org/10.1109/twc.2025.3598997",
       "publication": "IEEE Transactions on Wireless Communications",
       "codeRepository": "https://github.com/Sijing129/ISCC-FL"
@@ -367,8 +367,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 40
       },
-      "url": "https://arxiv.org/abs/2211.16162",
-      "sameAs": "https://arxiv.org/abs/2211.16162",
+      "url": "https://doi.org/10.1109/twc.2024.3350923",
+      "sameAs": "https://doi.org/10.1109/twc.2024.3350923",
       "identifier": "https://doi.org/10.1109/twc.2024.3350923",
       "publication": "IEEE Transactions on Wireless Communications"
     },
@@ -388,10 +388,10 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 32
       },
-      "url": "https://arxiv.org/abs/2105.10883",
-      "sameAs": "https://arxiv.org/abs/2105.10883",
+      "url": "https://doi.org/10.1109/iccworkshops50388.2021.9473694",
+      "sameAs": "https://doi.org/10.1109/iccworkshops50388.2021.9473694",
       "identifier": "https://doi.org/10.1109/iccworkshops50388.2021.9473694",
-      "publication": "IEEE International Conference on Communications workshops",
+      "publication": "IEEE International Conference on Communications Workshops",
       "codeRepository": "https://github.com/goldenBill/Byzantine_AirComp"
     },
     {
@@ -410,8 +410,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 19
       },
-      "url": "https://arxiv.org/abs/2102.13604",
-      "sameAs": "https://arxiv.org/abs/2102.13604",
+      "url": "https://doi.org/10.1109/spawc51858.2021.9593155",
+      "sameAs": "https://doi.org/10.1109/spawc51858.2021.9593155",
       "identifier": "https://doi.org/10.1109/spawc51858.2021.9593155",
       "publication": "IEEE International Workshop on Signal Processing Advances in Wireless Communications (SPAWC)",
       "codeRepository": "https://github.com/hku-icl/MisAlignedOAC"
@@ -432,8 +432,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 309
       },
-      "url": "https://arxiv.org/abs/1803.11129",
-      "sameAs": "https://arxiv.org/abs/1803.11129",
+      "url": "https://doi.org/10.1109/jiot.2018.2871070",
+      "sameAs": "https://doi.org/10.1109/jiot.2018.2871070",
       "identifier": "https://doi.org/10.1109/jiot.2018.2871070",
       "publication": "IEEE Internet of Things Journal"
     },
@@ -453,8 +453,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 296
       },
-      "url": "https://arxiv.org/abs/1906.06858",
-      "sameAs": "https://arxiv.org/abs/1906.06858",
+      "url": "https://doi.org/10.1109/twc.2020.3012287",
+      "sameAs": "https://doi.org/10.1109/twc.2020.3012287",
       "identifier": "https://doi.org/10.1109/twc.2020.3012287",
       "publication": "IEEE Transactions on Wireless Communications"
     },
@@ -474,8 +474,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 293
       },
-      "url": "https://arxiv.org/abs/1909.00329",
-      "sameAs": "https://arxiv.org/abs/1909.00329",
+      "url": "https://doi.org/10.1109/twc.2020.2993703",
+      "sameAs": "https://doi.org/10.1109/twc.2020.2993703",
       "identifier": "https://doi.org/10.1109/twc.2020.2993703",
       "publication": "IEEE Transactions on Wireless Communications"
     },
@@ -495,8 +495,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 249
       },
-      "url": "https://arxiv.org/abs/2210.11350",
-      "sameAs": "https://arxiv.org/abs/2210.11350",
+      "url": "https://doi.org/10.1109/comst.2023.3264649",
+      "sameAs": "https://doi.org/10.1109/comst.2023.3264649",
       "identifier": "https://doi.org/10.1109/comst.2023.3264649",
       "publication": "IEEE Communications Surveys & Tutorials"
     },
@@ -516,8 +516,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 75
       },
-      "url": "https://arxiv.org/abs/2501.16081",
-      "sameAs": "https://arxiv.org/abs/2501.16081",
+      "url": "https://doi.org/10.1109/tsp.2025.3536023",
+      "sameAs": "https://doi.org/10.1109/tsp.2025.3536023",
       "identifier": "https://doi.org/10.1109/tsp.2025.3536023",
       "publication": "IEEE Transactions on Signal Processing"
     },
@@ -537,8 +537,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 45
       },
-      "url": "https://arxiv.org/abs/2310.07405",
-      "sameAs": "https://arxiv.org/abs/2310.07405",
+      "url": "https://doi.org/10.1109/twc.2023.3313968",
+      "sameAs": "https://doi.org/10.1109/twc.2023.3313968",
       "identifier": "https://doi.org/10.1109/twc.2023.3313968",
       "publication": "IEEE Transactions on Wireless Communications"
     },
@@ -558,8 +558,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 40
       },
-      "url": "https://arxiv.org/abs/2305.17022",
-      "sameAs": "https://arxiv.org/abs/2305.17022",
+      "url": "https://doi.org/10.1109/twc.2024.3352504",
+      "sameAs": "https://doi.org/10.1109/twc.2024.3352504",
       "identifier": "https://doi.org/10.1109/twc.2024.3352504",
       "publication": "IEEE Transactions on Wireless Communications"
     },
@@ -579,8 +579,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 35
       },
-      "url": "https://arxiv.org/abs/2404.07121",
-      "sameAs": "https://arxiv.org/abs/2404.07121",
+      "url": "https://doi.org/10.1109/twc.2025.3540455",
+      "sameAs": "https://doi.org/10.1109/twc.2025.3540455",
       "identifier": "https://doi.org/10.1109/twc.2025.3540455",
       "publication": "IEEE Transactions on Wireless Communications"
     },

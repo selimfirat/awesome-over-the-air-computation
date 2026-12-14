@@ -5,7 +5,7 @@
   <link href="https://raw.githubusercontent.com/selimfirat/awesome-over-the-air-computation/main/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://github.com/selimfirat/awesome-over-the-air-computation" rel="alternate" type="text/html"/>
   <id>https://github.com/selimfirat/awesome-over-the-air-computation/feed.xml</id>
-  <updated>2026-12-14T05:51:08Z</updated>
+  <updated>2026-12-14T06:31:21Z</updated>
   <entry>
     <title>Combating Interference for Over-the-Air Federated Learning: A Statistical Approach via RIS</title>
     <link href="https://doi.org/10.1109/tsp.2025.3536023" rel="alternate"/>
@@ -156,7 +156,7 @@
     <id>https://github.com/selimfirat/awesome-over-the-air-computation#arxiv:2105.10883</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Over-the-Air Federated Learning (AirFL)"/>
-    <summary>Official code for Byzantine-Resilient Federated Machine Learning via Over-the-Air Computation. Venue: IEEE International Conference on Communications workshops (2021) | Citations: 32 | Code: https://github.com/goldenBill/Byzantine_AirComp</summary>
+    <summary>Official code for Byzantine-Resilient Federated Machine Learning via Over-the-Air Computation. Venue: IEEE International Conference on Communications Workshops (2021) | Citations: 32 | Code: https://github.com/goldenBill/Byzantine_AirComp</summary>
     <author><name>Shaoming Huang, Yong Zhou, Ting Wang, Yuanming Shi</name></author>
   </entry>
   <entry>
