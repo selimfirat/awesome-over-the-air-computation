@@ -59,7 +59,7 @@
     "doi": "10.1109/twc.2019.2961673",
     "url": "https://arxiv.org/abs/1812.11750",
     "pdf_url": "https://arxiv.org/pdf/1812.11750",
-    "code_url": "https://github.com/poga/awesome-federated-learning",
+    "code_url": "",
     "category": "Over-the-Air Federated Learning (AirFL)",
     "summary": "Formulates joint device selection and receive beamforming for fast global model aggregation via over-the-air computation.",
     "is_core_seed": true
@@ -80,7 +80,7 @@
     "doi": "10.1109/twc.2019.2946245",
     "url": "https://arxiv.org/abs/1812.11494",
     "pdf_url": "https://arxiv.org/pdf/1812.11494",
-    "code_url": "https://github.com/poga/awesome-federated-learning",
+    "code_url": "",
     "category": "Over-the-Air Federated Learning (AirFL)",
     "summary": "Introduces broadband analog aggregation across OFDM subcarriers with truncated channel inversion to cut federated edge learning latency.",
     "is_core_seed": true

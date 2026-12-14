@@ -1,16 +1,5 @@
 [
   {
-    "slug": "poga/awesome-federated-learning",
-    "url": "https://github.com/poga/awesome-federated-learning",
-    "stars": 544,
-    "stars_human": "544",
-    "category": "Paper Implementations",
-    "paper_key": "arxiv:1812.11750",
-    "paper_name": "AirFL (Yang et al.)",
-    "paper_url": "https://arxiv.org/abs/1812.11750",
-    "description": "Formulates joint device selection and receive beamforming for fast global model aggregation via over-the-air computation."
-  },
-  {
     "slug": "SIAT-INVS/CarlaFLCAV",
     "url": "https://github.com/SIAT-INVS/CarlaFLCAV",
     "stars": 180,

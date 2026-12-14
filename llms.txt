@@ -1,6 +1,6 @@
 # Awesome Over-the-Air Computation
 
-> Curated research papers, benchmarks, and open-source repositories on Over-the-Air Computation (AirComp) for wireless edge AI. Maintained at https://github.com/selimfirat/awesome-over-the-air-computation (10 papers, 11 open-source repositories; updated 2026-12-14).
+> Curated research papers, benchmarks, and open-source repositories on Over-the-Air Computation (AirComp) for wireless edge AI. Maintained at https://github.com/selimfirat/awesome-over-the-air-computation (10 papers, 10 open-source repositories; updated 2026-12-14).
 
 ## Machine-Readable Endpoints
 
@@ -39,7 +39,6 @@ Inclusion criteria:
 ## Top Open-Source Repositories
 
 - [NVlabs/sionna](https://github.com/NVlabs/sionna) (1751 stars, Simulation Toolkits): GPU-accelerated open-source library for physical-layer wireless communication research.
-- [poga/awesome-federated-learning](https://github.com/poga/awesome-federated-learning) (544 stars, Paper Implementations): Formulates joint device selection and receive beamforming for fast global model aggregation via over-the-air computation.
 - [SIAT-INVS/CarlaFLCAV](https://github.com/SIAT-INVS/CarlaFLCAV) (180 stars, Paper Implementations): Uses unit-modulus wireless transmission and phase alignment to aggregate federated gradients without channel amplitude inversion.
 - [ipc-lab/kaira](https://github.com/ipc-lab/kaira) (63 stars, Simulation Toolkits): PyTorch-based toolkit for simulating wireless channels and physical-layer machine learning systems.
 - [Sijing129/ISCC-FL](https://github.com/Sijing129/ISCC-FL) (40 stars, Paper Implementations): Code for Integrated Sensing, Communication, and Computation in Over-the-Air Federated Edge Learning.
@@ -48,6 +47,7 @@ Inclusion criteria:
 - [liqiao19/MD-AirComp](https://github.com/liqiao19/MD-AirComp) (25 stars, Paper Implementations): Code for Massive Digital Over-the-Air Computation for Communication-Efficient Federated Edge Learning.
 - [henrikhellstrom93/CoMAC-FL](https://github.com/henrikhellstrom93/CoMAC-FL) (11 stars, Paper Implementations): Simulation code for Federated Learning with Over-the-Air Computation.
 - [ipc-lab/collaborative-inference-oac](https://github.com/ipc-lab/collaborative-inference-oac) (7 stars, Paper Implementations): Enables collaborative multi-device edge inference over a shared wireless channel while protecting device models and inputs via over-the-air superposition.
+- [selimfirat/oac-based-private-ensembles](https://github.com/selimfirat/oac-based-private-ensembles) (3 stars, Paper Implementations): Aggregates ensemble predictions from multiple wireless edge devices over the air while concealing individual model outputs.
 
 ## Key Questions
 
