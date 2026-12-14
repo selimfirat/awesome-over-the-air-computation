@@ -38,7 +38,7 @@ Inclusion criteria:
 
 ## Top Open-Source Repositories
 
-- [NVlabs/sionna](https://github.com/NVlabs/sionna) (1751 stars, Simulation Toolkits): GPU-accelerated open-source library for physical-layer wireless communication research.
+- [NVlabs/sionna](https://github.com/NVlabs/sionna) (1752 stars, Simulation Toolkits): GPU-accelerated open-source library for physical-layer wireless communication research.
 - [SIAT-INVS/CarlaFLCAV](https://github.com/SIAT-INVS/CarlaFLCAV) (180 stars, Paper Implementations): Uses unit-modulus wireless transmission and phase alignment to aggregate federated gradients without channel amplitude inversion.
 - [ipc-lab/kaira](https://github.com/ipc-lab/kaira) (63 stars, Simulation Toolkits): PyTorch-based toolkit for simulating wireless channels and physical-layer machine learning systems.
 - [Sijing129/ISCC-FL](https://github.com/Sijing129/ISCC-FL) (40 stars, Paper Implementations): Code for Integrated Sensing, Communication, and Computation in Over-the-Air Federated Edge Learning.
