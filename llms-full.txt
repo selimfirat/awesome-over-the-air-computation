@@ -2,7 +2,7 @@
 
 Repository: https://github.com/selimfirat/awesome-over-the-air-computation
 Last Updated: 2026-12-14
-Counts: 10 papers, 10 open-source repositories
+Counts: 10 papers, 11 open-source repositories
 Topics: over-the-air-computation, aircomp, federated-learning, edge-inference, wireless-communications, physical-layer-privacy, mimo, ris, awesome-list, machine-learning, research-papers, llms-txt, 6g
 
 Curated research papers, benchmarks, and open-source repositories on Over-the-Air Computation (AirComp) for wireless edge AI.
@@ -79,6 +79,7 @@ Curated research papers, benchmarks, and open-source repositories on Over-the-Ai
 
 ## Open-Source Repositories
 
+- NVlabs/sionna (NVlabs/sionna) | Stars: 1751 | Category: Simulation Toolkits | URL: https://github.com/NVlabs/sionna | GPU-accelerated open-source library for physical-layer wireless communication research.
 - poga/awesome-federated-learning (poga/awesome-federated-learning) | Stars: 544 | Category: Paper Implementations | URL: https://github.com/poga/awesome-federated-learning | Formulates joint device selection and receive beamforming for fast global model aggregation via over-the-air computation.
 - SIAT-INVS/CarlaFLCAV (SIAT-INVS/CarlaFLCAV) | Stars: 180 | Category: Paper Implementations | URL: https://github.com/SIAT-INVS/CarlaFLCAV | Uses unit-modulus wireless transmission and phase alignment to aggregate federated gradients without channel amplitude inversion.
 - ipc-lab/kaira (ipc-lab/kaira) | Stars: 63 | Category: Simulation Toolkits | URL: https://github.com/ipc-lab/kaira | PyTorch-based toolkit for simulating wireless channels and physical-layer machine learning systems.

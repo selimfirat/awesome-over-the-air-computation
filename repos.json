@@ -99,6 +99,17 @@
     "description": "Aggregates ensemble predictions from multiple wireless edge devices over the air while concealing individual model outputs."
   },
   {
+    "slug": "NVlabs/sionna",
+    "url": "https://github.com/NVlabs/sionna",
+    "stars": 1751,
+    "stars_human": "1.8k",
+    "category": "Simulation Toolkits",
+    "paper_key": null,
+    "paper_name": "",
+    "paper_url": "",
+    "description": "GPU-accelerated open-source library for physical-layer wireless communication research."
+  },
+  {
     "slug": "ipc-lab/kaira",
     "url": "https://github.com/ipc-lab/kaira",
     "stars": 63,

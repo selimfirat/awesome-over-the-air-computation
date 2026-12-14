@@ -437,6 +437,20 @@
     {
       "@type": "SoftwareSourceCode",
       "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#repo-10",
+      "name": "NVlabs/sionna",
+      "codeRepository": "https://github.com/NVlabs/sionna",
+      "url": "https://github.com/NVlabs/sionna",
+      "applicationCategory": "Simulation Toolkits",
+      "description": "GPU-accelerated open-source library for physical-layer wireless communication research.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 1751
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#repo-11",
       "name": "ipc-lab/kaira",
       "codeRepository": "https://github.com/ipc-lab/kaira",
       "url": "https://github.com/ipc-lab/kaira",
