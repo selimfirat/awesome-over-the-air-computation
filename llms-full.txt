@@ -153,8 +153,8 @@ Curated research papers, benchmarks, and open-source repositories on Over-the-Ai
 
 ## Related Lists
 
-- Awesome Deep Joint Source-Channel Coding | URL: https://github.com/selimfirat/awesome-deep-jscc | Curated papers and code on end-to-end neural joint source-channel coding, generative JSCC, and digital semantic communications.
-- Awesome Neural Channel Coding | URL: https://github.com/selimfirat/awesome-neural-channel-coding | Curated papers and open-source implementations on neural decoders, error correction code transformers, and learned channel codes.
+- Awesome DeepJSCC | URL: https://github.com/selimfirat/awesome-deep-jscc | Curated research papers, benchmarks, and open-source repositories on Deep Joint Source-Channel Coding and semantic communications.
+- Awesome Neural Channel Coding | URL: https://github.com/selimfirat/awesome-neural-channel-coding | Curated research papers, benchmarks, and open-source repositories on neural and transformer error-correcting codes.
 
 ## Frequently Asked Questions
 
