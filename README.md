@@ -26,6 +26,7 @@ Curated list of papers, benchmarks, and repositories on **AirComp**.
 - [Open-Source Repositories](#open-source-repositories) (10)
   - [Paper Implementations](#paper-implementations)
   - [Simulation Toolkits](#simulation-toolkits)
+- [Datasets & Benchmarks](#datasets--benchmarks) (3)
 - [Scope and Inclusion Criteria](#scope-and-inclusion-criteria)
 - [FAQ](#faq)
 - [Related Lists](#related-lists)
@@ -93,6 +94,14 @@ Official paper implementations and core open-source libraries ordered by GitHub 
 | [**NVlabs/sionna**](https://github.com/NVlabs/sionna) | GPU-accelerated open-source library for physical-layer wireless communication research. | <a><img src="https://img.shields.io/badge/%E2%98%85-1.8k-0F766E?style=flat-square&labelColor=111827" alt="★ 1.8k"></a> |
 | [**ipc-lab/kaira**](https://github.com/ipc-lab/kaira) | PyTorch-based toolkit for simulating wireless channels and physical-layer machine learning systems. | <a><img src="https://img.shields.io/badge/%E2%98%85-63-0F766E?style=flat-square&labelColor=111827" alt="★ 63"></a> |
 | [**henrikhellstrom93/CoMAC-FL**](https://github.com/henrikhellstrom93/CoMAC-FL) | Simulation code for Federated Learning with Over-the-Air Computation. | <a><img src="https://img.shields.io/badge/%E2%98%85-11-0F766E?style=flat-square&labelColor=111827" alt="★ 11"></a> |
+
+## Datasets & Benchmarks
+
+| Benchmark | Type | Focus |
+| :--- | :--- | :--- |
+| [**DeepMIMO**](https://www.deepmimo.net/) | Wireless Channel Dataset | Ray-tracing MIMO and millimeter-wave channel dataset used to evaluate beamforming, RIS, and AirComp transceiver designs. |
+| [**LEAF Federated Benchmark**](https://github.com/TalwalkarLab/leaf) | Federated Learning Benchmark | Non-IID federated datasets (FEMNIST, Shakespeare, CelebA) widely used to evaluate over-the-air federated learning convergence. |
+| [**Flower**](https://github.com/flwrlabs/flower) | Federated Simulation Framework | Scalable federated learning simulation testbed used as a baseline for communication-efficient and over-the-air aggregation studies. |
 
 ## Scope and Inclusion Criteria
 

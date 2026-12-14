@@ -151,6 +151,12 @@ Curated research papers, benchmarks, and open-source repositories on Over-the-Ai
 - ipc-lab/collaborative-inference-oac (ipc-lab/collaborative-inference-oac) | Stars: 7 | Category: Paper Implementations | URL: https://github.com/ipc-lab/collaborative-inference-oac | Official code for Private Collaborative Edge Inference via Over-the-Air Computation (IEEE TMLCN 2025).
 - selimfirat/oac-based-private-ensembles (selimfirat/oac-based-private-ensembles) | Stars: 3 | Category: Paper Implementations | URL: https://github.com/selimfirat/oac-based-private-ensembles | Official source code for Over-the-Air Ensemble Inference with Model Privacy (IEEE ISIT 2022).
 
+## Datasets & Benchmarks
+
+- DeepMIMO (Wireless Channel Dataset) | URL: https://www.deepmimo.net/ | Ray-tracing MIMO and millimeter-wave channel dataset used to evaluate beamforming, RIS, and AirComp transceiver designs.
+- LEAF Federated Benchmark (Federated Learning Benchmark) | URL: https://github.com/TalwalkarLab/leaf | Non-IID federated datasets (FEMNIST, Shakespeare, CelebA) widely used to evaluate over-the-air federated learning convergence.
+- Flower (Federated Simulation Framework) | URL: https://github.com/flwrlabs/flower | Scalable federated learning simulation testbed used as a baseline for communication-efficient and over-the-air aggregation studies.
+
 ## Related Lists
 
 - Awesome DeepJSCC | URL: https://github.com/selimfirat/awesome-deep-jscc | Curated research papers, benchmarks, and open-source repositories on Deep Joint Source-Channel Coding and semantic communications.
