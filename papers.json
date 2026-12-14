@@ -86,6 +86,28 @@
     "is_core_seed": true
   },
   {
+    "key": "arxiv:2405.15969",
+    "short_name": "MD-AirComp",
+    "title": "Massive Digital Over-the-Air Computation for Communication-Efficient Federated Edge Learning",
+    "authors": [
+      "Li Qiao",
+      "Zhen Gao",
+      "Mahdi Boloursaz Mashhadi",
+      "Denız Gündüz"
+    ],
+    "year": 2024,
+    "citations": 83,
+    "venue": "IEEE Journal on Selected Areas in Communications",
+    "arxiv_id": "2405.15969",
+    "doi": "10.1109/jsac.2024.3431572",
+    "url": "https://arxiv.org/abs/2405.15969",
+    "pdf_url": "https://arxiv.org/pdf/2405.15969",
+    "code_url": "https://github.com/liqiao19/MD-AirComp",
+    "category": "Over-the-Air Federated Learning (AirFL)",
+    "summary": "Code for Massive Digital Over-the-Air Computation for Communication-Efficient Federated Edge Learning.",
+    "is_core_seed": false
+  },
+  {
     "key": "arxiv:2101.12051",
     "short_name": "UM-AirFL",
     "title": "Edge Federated Learning via Unit-Modulus Over-The-Air Computation",
@@ -110,6 +132,31 @@
     "is_core_seed": true
   },
   {
+    "key": "doi:10.1109/twc.2025.3598997",
+    "short_name": "ISCC-FL",
+    "title": "Integrated Sensing, Communication, and Computation for Over-the-Air Federated Edge Learning",
+    "authors": [
+      "Dingzhu Wen",
+      "Sijing Xie",
+      "Xiaowen Cao",
+      "Yuanhao Cui",
+      "Jie Xu",
+      "Yuanming Shi",
+      "Shuguang Robert Cui"
+    ],
+    "year": 2025,
+    "citations": 64,
+    "venue": "IEEE Transactions on Wireless Communications",
+    "arxiv_id": null,
+    "doi": "10.1109/twc.2025.3598997",
+    "url": "https://doi.org/10.1109/TWC.2025.3598997",
+    "pdf_url": "",
+    "code_url": "https://github.com/Sijing129/ISCC-FL",
+    "category": "Over-the-Air Federated Learning (AirFL)",
+    "summary": "Code for Integrated Sensing, Communication, and Computation in Over-the-Air Federated Edge Learning.",
+    "is_core_seed": false
+  },
+  {
     "key": "doi:10.1109/twc.2022.3175887",
     "short_name": "StatCSI-AirFL",
     "title": "Federated Learning via Over-the-Air Computation With Statistical Channel State Information",
@@ -128,6 +175,49 @@
     "category": "Over-the-Air Federated Learning (AirFL)",
     "summary": "Optimizes AirComp federated learning using only statistical CSI to lower channel estimation overhead.",
     "is_core_seed": true
+  },
+  {
+    "key": "arxiv:2105.10883",
+    "short_name": "Byzantine_AirComp",
+    "title": "Byzantine-Resilient Federated Machine Learning via Over-the-Air Computation",
+    "authors": [
+      "Shaoming Huang",
+      "Yong Zhou",
+      "Ting Wang",
+      "Yuanming Shi"
+    ],
+    "year": 2021,
+    "citations": 32,
+    "venue": "IEEE International Conference on Communications workshops",
+    "arxiv_id": "2105.10883",
+    "doi": "10.1109/iccworkshops50388.2021.9473694",
+    "url": "https://arxiv.org/abs/2105.10883",
+    "pdf_url": "https://arxiv.org/pdf/2105.10883",
+    "code_url": "https://github.com/goldenBill/Byzantine_AirComp",
+    "category": "Over-the-Air Federated Learning (AirFL)",
+    "summary": "Official code for Byzantine-Resilient Federated Machine Learning via Over-the-Air Computation.",
+    "is_core_seed": false
+  },
+  {
+    "key": "arxiv:2102.13604",
+    "short_name": "MisAlignedOAC",
+    "title": "Federated Edge Learning with Misaligned Over-The-Air Computation",
+    "authors": [
+      "Yulin Shao",
+      "Denız Gündüz",
+      "Soung Chang Liew"
+    ],
+    "year": 2021,
+    "citations": 19,
+    "venue": "IEEE International Workshop on Signal Processing Advances in Wireless Communications (SPAWC)",
+    "arxiv_id": "2102.13604",
+    "doi": "10.1109/spawc51858.2021.9593155",
+    "url": "https://arxiv.org/abs/2102.13604",
+    "pdf_url": "https://arxiv.org/pdf/2102.13604",
+    "code_url": "https://github.com/hku-icl/MisAlignedOAC",
+    "category": "Over-the-Air Federated Learning (AirFL)",
+    "summary": "Official code for Federated Edge Learning with Misaligned Over-The-Air Computation.",
+    "is_core_seed": false
   },
   {
     "key": "arxiv:1803.11129",

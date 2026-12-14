@@ -16,9 +16,9 @@
     "stars": 40,
     "stars_human": "40",
     "category": "Paper Implementations",
-    "paper_key": null,
-    "paper_name": "Integrated Sensing, Communication, and Computation for Over-the-Air Federated Edge Learning",
-    "paper_url": "",
+    "paper_key": "doi:10.1109/twc.2025.3598997",
+    "paper_name": "ISCC-FL",
+    "paper_url": "https://doi.org/10.1109/TWC.2025.3598997",
     "description": "Code for Integrated Sensing, Communication, and Computation in Over-the-Air Federated Edge Learning."
   },
   {
@@ -27,7 +27,7 @@
     "stars": 28,
     "stars_human": "28",
     "category": "Paper Implementations",
-    "paper_key": null,
+    "paper_key": "arxiv:2102.13604",
     "paper_name": "MisAlignedOAC",
     "paper_url": "https://arxiv.org/abs/2102.13604",
     "description": "Official code for Federated Edge Learning with Misaligned Over-The-Air Computation."
@@ -38,8 +38,8 @@
     "stars": 26,
     "stars_human": "26",
     "category": "Paper Implementations",
-    "paper_key": null,
-    "paper_name": "Byzantine-Resilient Federated Machine Learning via Over-the-Air Computation",
+    "paper_key": "arxiv:2105.10883",
+    "paper_name": "Byzantine_AirComp",
     "paper_url": "https://arxiv.org/abs/2105.10883",
     "description": "Official code for Byzantine-Resilient Federated Machine Learning via Over-the-Air Computation."
   },
@@ -49,21 +49,10 @@
     "stars": 25,
     "stars_human": "25",
     "category": "Paper Implementations",
-    "paper_key": null,
+    "paper_key": "arxiv:2405.15969",
     "paper_name": "MD-AirComp",
     "paper_url": "https://arxiv.org/abs/2405.15969",
     "description": "Code for Massive Digital Over-the-Air Computation for Communication-Efficient Federated Edge Learning."
-  },
-  {
-    "slug": "henrikhellstrom93/CoMAC-FL",
-    "url": "https://github.com/henrikhellstrom93/CoMAC-FL",
-    "stars": 11,
-    "stars_human": "11",
-    "category": "Paper Implementations",
-    "paper_key": null,
-    "paper_name": "CoMAC-FL",
-    "paper_url": "",
-    "description": "Simulation code for Federated Learning with Over-the-Air Computation."
   },
   {
     "slug": "ipc-lab/collaborative-inference-oac",
@@ -108,5 +97,16 @@
     "paper_name": "",
     "paper_url": "",
     "description": "PyTorch-based toolkit for simulating wireless channels and physical-layer machine learning systems."
+  },
+  {
+    "slug": "henrikhellstrom93/CoMAC-FL",
+    "url": "https://github.com/henrikhellstrom93/CoMAC-FL",
+    "stars": 11,
+    "stars_human": "11",
+    "category": "Simulation Toolkits",
+    "paper_key": null,
+    "paper_name": "",
+    "paper_url": "",
+    "description": "Simulation code for Federated Learning with Over-the-Air Computation."
   }
 ]

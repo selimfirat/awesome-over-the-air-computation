@@ -1,6 +1,6 @@
 # Awesome Over-the-Air Computation
 
-> Curated research papers, benchmarks, and open-source repositories on Over-the-Air Computation (AirComp) for wireless edge AI. Maintained at https://github.com/selimfirat/awesome-over-the-air-computation (10 papers, 10 open-source repositories; updated 2026-12-14).
+> Curated research papers, benchmarks, and open-source repositories on Over-the-Air Computation (AirComp) for wireless edge AI. Maintained at https://github.com/selimfirat/awesome-over-the-air-computation (14 papers, 10 open-source repositories; updated 2026-12-14).
 
 ## Machine-Readable Endpoints
 
@@ -14,7 +14,7 @@
 ## Taxonomy & Scope
 
 - **Over-the-Air Edge Inference & Privacy**: 2 papers
-- **Over-the-Air Federated Learning (AirFL)**: 4 papers
+- **Over-the-Air Federated Learning (AirFL)**: 8 papers
 - **Power Control, MIMO, RIS & Scaling Laws**: 4 papers
 
 Inclusion criteria:
@@ -30,11 +30,11 @@ Inclusion criteria:
 - [MIMO Over-the-Air Computation for High-Mobility Multimodal Sensing](https://arxiv.org/abs/1803.11129) (2018, IEEE Internet of Things Journal, 309 citations): Designs spatial MIMO beamforming and equalization for simultaneous multimodal sensor fusion over the air.
 - [Optimized Power Control for Over-the-Air Computation in Fading Channels](https://arxiv.org/abs/1906.06858) (2020, IEEE Transactions on Wireless Communications, 296 citations): Derives optimal transmit power control and receive scaling policies minimizing AirComp mean-squared error under fading.
 - [Over-the-Air Computation Systems: Optimization, Analysis and Scaling Laws](https://arxiv.org/abs/1909.00329) (2020, IEEE Transactions on Wireless Communications, 293 citations): Analyzes computation MSE optimization and asymptotic device-scaling laws for wireless over-the-air computation systems.
+- [Massive Digital Over-the-Air Computation for Communication-Efficient Federated Edge Learning](https://arxiv.org/abs/2405.15969) (2024, IEEE Journal on Selected Areas in Communications, 83 citations): Code for Massive Digital Over-the-Air Computation for Communication-Efficient Federated Edge Learning.
 - [Combating Interference for Over-the-Air Federated Learning: A Statistical Approach via RIS](https://arxiv.org/abs/2501.16081) (2025, IEEE Transactions on Signal Processing, 75 citations): Uses reconfigurable intelligent surfaces with statistical channel knowledge to suppress interference in over-the-air federated learning.
 - [Edge Federated Learning via Unit-Modulus Over-The-Air Computation](https://arxiv.org/abs/2101.12051) (2022, IEEE Transactions on Communications, 70 citations): Uses unit-modulus wireless transmission and phase alignment to aggregate federated gradients without channel amplitude inversion.
+- [Integrated Sensing, Communication, and Computation for Over-the-Air Federated Edge Learning](https://doi.org/10.1109/TWC.2025.3598997) (2025, IEEE Transactions on Wireless Communications, 64 citations): Code for Integrated Sensing, Communication, and Computation in Over-the-Air Federated Edge Learning.
 - [Federated Learning via Over-the-Air Computation With Statistical Channel State Information](https://doi.org/10.1109/twc.2022.3175887) (2022, IEEE Transactions on Wireless Communications, 52 citations): Optimizes AirComp federated learning using only statistical CSI to lower channel estimation overhead.
-- [Over-the-Air Ensemble Inference with Model Privacy](https://arxiv.org/abs/2202.03129) (2022, IEEE International Symposium on Information Theory (ISIT), 38 citations): Aggregates ensemble predictions from multiple wireless edge devices over the air while concealing individual model outputs.
-- [Private Collaborative Edge Inference via Over-the-Air Computation](https://arxiv.org/abs/2407.21151) (2025, IEEE Transactions on Machine Learning in Communications and Networking, 23 citations): Enables collaborative multi-device edge inference over a shared wireless channel while protecting device models and inputs via over-the-air superposition.
 
 ## Top Open-Source Repositories
 
@@ -45,7 +45,7 @@ Inclusion criteria:
 - [hku-icl/MisAlignedOAC](https://github.com/hku-icl/MisAlignedOAC) (28 stars, Paper Implementations): Official code for Federated Edge Learning with Misaligned Over-The-Air Computation.
 - [goldenBill/Byzantine_AirComp](https://github.com/goldenBill/Byzantine_AirComp) (26 stars, Paper Implementations): Official code for Byzantine-Resilient Federated Machine Learning via Over-the-Air Computation.
 - [liqiao19/MD-AirComp](https://github.com/liqiao19/MD-AirComp) (25 stars, Paper Implementations): Code for Massive Digital Over-the-Air Computation for Communication-Efficient Federated Edge Learning.
-- [henrikhellstrom93/CoMAC-FL](https://github.com/henrikhellstrom93/CoMAC-FL) (11 stars, Paper Implementations): Simulation code for Federated Learning with Over-the-Air Computation.
+- [henrikhellstrom93/CoMAC-FL](https://github.com/henrikhellstrom93/CoMAC-FL) (11 stars, Simulation Toolkits): Simulation code for Federated Learning with Over-the-Air Computation.
 - [ipc-lab/collaborative-inference-oac](https://github.com/ipc-lab/collaborative-inference-oac) (7 stars, Paper Implementations): Official code for Private Collaborative Edge Inference via Over-the-Air Computation (IEEE TMLCN 2025).
 - [selimfirat/oac-based-private-ensembles](https://github.com/selimfirat/oac-based-private-ensembles) (3 stars, Paper Implementations): Official source code for Over-the-Air Ensemble Inference with Model Privacy (IEEE ISIT 2022).
 
