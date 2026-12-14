@@ -1,8 +1,8 @@
 # Awesome Over-the-Air Computation (Complete Machine-Readable Digest)
 
 Repository: https://github.com/selimfirat/awesome-over-the-air-computation
-Last Updated: 2026-12-13
-Counts: 10 papers, 7 open-source repositories
+Last Updated: 2026-12-14
+Counts: 10 papers, 10 open-source repositories
 Topics: over-the-air-computation, aircomp, federated-learning, edge-inference, wireless-communications, physical-layer-privacy, mimo, ris, awesome-list, machine-learning, research-papers, llms-txt, 6g
 
 Curated research papers, benchmarks, and open-source repositories on Over-the-Air Computation (AirComp) for wireless edge AI.
@@ -20,6 +20,7 @@ Curated research papers, benchmarks, and open-source repositories on Over-the-Ai
 - Year: 2025 | Venue: IEEE Transactions on Machine Learning in Communications and Networking | Citations: 23 | arXiv: 2407.21151 | DOI: 10.1109/tmlcn.2025.3526551
 - Paper URL: https://arxiv.org/abs/2407.21151
 - PDF URL: https://arxiv.org/pdf/2407.21151
+- Code URL: https://github.com/ipc-lab/collaborative-inference-oac
 - Summary: Enables collaborative multi-device edge inference over a shared wireless channel while protecting device models and inputs via over-the-air superposition.
 
 ## Over-the-Air Federated Learning (AirFL)
@@ -28,18 +29,21 @@ Curated research papers, benchmarks, and open-source repositories on Over-the-Ai
 - Year: 2020 | Venue: IEEE Transactions on Wireless Communications | Citations: 1272 | arXiv: 1812.11750 | DOI: 10.1109/twc.2019.2961673
 - Paper URL: https://arxiv.org/abs/1812.11750
 - PDF URL: https://arxiv.org/pdf/1812.11750
+- Code URL: https://github.com/poga/awesome-federated-learning
 - Summary: Formulates joint device selection and receive beamforming for fast global model aggregation via over-the-air computation.
 
 ### Broadband Analog Aggregation for Low-Latency Federated Edge Learning
 - Year: 2019 | Venue: IEEE Transactions on Wireless Communications | Citations: 934 | arXiv: 1812.11494 | DOI: 10.1109/twc.2019.2946245
 - Paper URL: https://arxiv.org/abs/1812.11494
 - PDF URL: https://arxiv.org/pdf/1812.11494
+- Code URL: https://github.com/poga/awesome-federated-learning
 - Summary: Introduces broadband analog aggregation across OFDM subcarriers with truncated channel inversion to cut federated edge learning latency.
 
 ### Edge Federated Learning via Unit-Modulus Over-The-Air Computation
 - Year: 2022 | Venue: IEEE Transactions on Communications | Citations: 70 | arXiv: 2101.12051 | DOI: 10.1109/tcomm.2022.3153488
 - Paper URL: https://arxiv.org/abs/2101.12051
 - PDF URL: https://arxiv.org/pdf/2101.12051
+- Code URL: https://github.com/SIAT-INVS/CarlaFLCAV
 - Summary: Uses unit-modulus wireless transmission and phase alignment to aggregate federated gradients without channel amplitude inversion.
 
 ### Federated Learning via Over-the-Air Computation With Statistical Channel State Information
@@ -75,12 +79,15 @@ Curated research papers, benchmarks, and open-source repositories on Over-the-Ai
 
 ## Open-Source Repositories
 
+- poga/awesome-federated-learning (poga/awesome-federated-learning) | Stars: 544 | Category: Paper Implementations | URL: https://github.com/poga/awesome-federated-learning | Formulates joint device selection and receive beamforming for fast global model aggregation via over-the-air computation.
+- SIAT-INVS/CarlaFLCAV (SIAT-INVS/CarlaFLCAV) | Stars: 180 | Category: Paper Implementations | URL: https://github.com/SIAT-INVS/CarlaFLCAV | Uses unit-modulus wireless transmission and phase alignment to aggregate federated gradients without channel amplitude inversion.
 - ipc-lab/kaira (ipc-lab/kaira) | Stars: 63 | Category: Simulation Toolkits | URL: https://github.com/ipc-lab/kaira | PyTorch-based toolkit for simulating wireless channels and physical-layer machine learning systems.
 - Sijing129/ISCC-FL (Sijing129/ISCC-FL) | Stars: 40 | Category: Paper Implementations | URL: https://github.com/Sijing129/ISCC-FL | Code for Integrated Sensing, Communication, and Computation in Over-the-Air Federated Edge Learning.
 - hku-icl/MisAlignedOAC (hku-icl/MisAlignedOAC) | Stars: 28 | Category: Paper Implementations | URL: https://github.com/hku-icl/MisAlignedOAC | Official code for Federated Edge Learning with Misaligned Over-The-Air Computation.
 - goldenBill/Byzantine_AirComp (goldenBill/Byzantine_AirComp) | Stars: 26 | Category: Paper Implementations | URL: https://github.com/goldenBill/Byzantine_AirComp | Official code for Byzantine-Resilient Federated Machine Learning via Over-the-Air Computation.
 - liqiao19/MD-AirComp (liqiao19/MD-AirComp) | Stars: 25 | Category: Paper Implementations | URL: https://github.com/liqiao19/MD-AirComp | Code for Massive Digital Over-the-Air Computation for Communication-Efficient Federated Edge Learning.
 - henrikhellstrom93/CoMAC-FL (henrikhellstrom93/CoMAC-FL) | Stars: 11 | Category: Paper Implementations | URL: https://github.com/henrikhellstrom93/CoMAC-FL | Simulation code for Federated Learning with Over-the-Air Computation.
+- ipc-lab/collaborative-inference-oac (ipc-lab/collaborative-inference-oac) | Stars: 7 | Category: Paper Implementations | URL: https://github.com/ipc-lab/collaborative-inference-oac | Enables collaborative multi-device edge inference over a shared wireless channel while protecting device models and inputs via over-the-air superposition.
 - selimfirat/oac-based-private-ensembles (selimfirat/oac-based-private-ensembles) | Stars: 3 | Category: Paper Implementations | URL: https://github.com/selimfirat/oac-based-private-ensembles | Aggregates ensemble predictions from multiple wireless edge devices over the air while concealing individual model outputs.
 
 ## Frequently Asked Questions

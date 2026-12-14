@@ -7,7 +7,7 @@
       "name": "Awesome Over-the-Air Computation",
       "description": "Curated, weekly-updated list of papers and open-source repos on Over-the-Air Computation (AirComp) for federated learning, collaborative edge inference, and privacy.",
       "url": "https://github.com/selimfirat/awesome-over-the-air-computation",
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-14",
       "license": "https://creativecommons.org/publicdomain/zero/1.0/",
       "keywords": [
         "over-the-air-computation",
@@ -134,7 +134,8 @@
       "url": "https://arxiv.org/abs/2407.21151",
       "sameAs": "https://arxiv.org/abs/2407.21151",
       "identifier": "https://doi.org/10.1109/tmlcn.2025.3526551",
-      "publication": "IEEE Transactions on Machine Learning in Communications and Networking"
+      "publication": "IEEE Transactions on Machine Learning in Communications and Networking",
+      "codeRepository": "https://github.com/ipc-lab/collaborative-inference-oac"
     },
     {
       "@type": "ScholarlyArticle",
@@ -155,7 +156,8 @@
       "url": "https://arxiv.org/abs/1812.11750",
       "sameAs": "https://arxiv.org/abs/1812.11750",
       "identifier": "https://doi.org/10.1109/twc.2019.2961673",
-      "publication": "IEEE Transactions on Wireless Communications"
+      "publication": "IEEE Transactions on Wireless Communications",
+      "codeRepository": "https://github.com/poga/awesome-federated-learning"
     },
     {
       "@type": "ScholarlyArticle",
@@ -176,7 +178,8 @@
       "url": "https://arxiv.org/abs/1812.11494",
       "sameAs": "https://arxiv.org/abs/1812.11494",
       "identifier": "https://doi.org/10.1109/twc.2019.2946245",
-      "publication": "IEEE Transactions on Wireless Communications"
+      "publication": "IEEE Transactions on Wireless Communications",
+      "codeRepository": "https://github.com/poga/awesome-federated-learning"
     },
     {
       "@type": "ScholarlyArticle",
@@ -197,7 +200,8 @@
       "url": "https://arxiv.org/abs/2101.12051",
       "sameAs": "https://arxiv.org/abs/2101.12051",
       "identifier": "https://doi.org/10.1109/tcomm.2022.3153488",
-      "publication": "IEEE Transactions on Communications"
+      "publication": "IEEE Transactions on Communications",
+      "codeRepository": "https://github.com/SIAT-INVS/CarlaFLCAV"
     },
     {
       "@type": "ScholarlyArticle",
@@ -307,6 +311,34 @@
     {
       "@type": "SoftwareSourceCode",
       "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#repo-1",
+      "name": "poga/awesome-federated-learning",
+      "codeRepository": "https://github.com/poga/awesome-federated-learning",
+      "url": "https://github.com/poga/awesome-federated-learning",
+      "applicationCategory": "Paper Implementations",
+      "description": "Formulates joint device selection and receive beamforming for fast global model aggregation via over-the-air computation.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 544
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#repo-2",
+      "name": "SIAT-INVS/CarlaFLCAV",
+      "codeRepository": "https://github.com/SIAT-INVS/CarlaFLCAV",
+      "url": "https://github.com/SIAT-INVS/CarlaFLCAV",
+      "applicationCategory": "Paper Implementations",
+      "description": "Uses unit-modulus wireless transmission and phase alignment to aggregate federated gradients without channel amplitude inversion.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 180
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#repo-3",
       "name": "Sijing129/ISCC-FL",
       "codeRepository": "https://github.com/Sijing129/ISCC-FL",
       "url": "https://github.com/Sijing129/ISCC-FL",
@@ -320,7 +352,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#repo-2",
+      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#repo-4",
       "name": "hku-icl/MisAlignedOAC",
       "codeRepository": "https://github.com/hku-icl/MisAlignedOAC",
       "url": "https://github.com/hku-icl/MisAlignedOAC",
@@ -334,7 +366,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#repo-3",
+      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#repo-5",
       "name": "goldenBill/Byzantine_AirComp",
       "codeRepository": "https://github.com/goldenBill/Byzantine_AirComp",
       "url": "https://github.com/goldenBill/Byzantine_AirComp",
@@ -348,7 +380,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#repo-4",
+      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#repo-6",
       "name": "liqiao19/MD-AirComp",
       "codeRepository": "https://github.com/liqiao19/MD-AirComp",
       "url": "https://github.com/liqiao19/MD-AirComp",
@@ -362,7 +394,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#repo-5",
+      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#repo-7",
       "name": "henrikhellstrom93/CoMAC-FL",
       "codeRepository": "https://github.com/henrikhellstrom93/CoMAC-FL",
       "url": "https://github.com/henrikhellstrom93/CoMAC-FL",
@@ -376,7 +408,21 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#repo-6",
+      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#repo-8",
+      "name": "ipc-lab/collaborative-inference-oac",
+      "codeRepository": "https://github.com/ipc-lab/collaborative-inference-oac",
+      "url": "https://github.com/ipc-lab/collaborative-inference-oac",
+      "applicationCategory": "Paper Implementations",
+      "description": "Enables collaborative multi-device edge inference over a shared wireless channel while protecting device models and inputs via over-the-air superposition.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 7
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#repo-9",
       "name": "selimfirat/oac-based-private-ensembles",
       "codeRepository": "https://github.com/selimfirat/oac-based-private-ensembles",
       "url": "https://github.com/selimfirat/oac-based-private-ensembles",
@@ -390,7 +436,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#repo-7",
+      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#repo-10",
       "name": "ipc-lab/kaira",
       "codeRepository": "https://github.com/ipc-lab/kaira",
       "url": "https://github.com/ipc-lab/kaira",

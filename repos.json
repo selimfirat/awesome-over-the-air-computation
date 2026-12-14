@@ -1,5 +1,27 @@
 [
   {
+    "slug": "poga/awesome-federated-learning",
+    "url": "https://github.com/poga/awesome-federated-learning",
+    "stars": 544,
+    "stars_human": "544",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:1812.11750",
+    "paper_name": "AirFL (Yang et al.)",
+    "paper_url": "https://arxiv.org/abs/1812.11750",
+    "description": "Formulates joint device selection and receive beamforming for fast global model aggregation via over-the-air computation."
+  },
+  {
+    "slug": "SIAT-INVS/CarlaFLCAV",
+    "url": "https://github.com/SIAT-INVS/CarlaFLCAV",
+    "stars": 180,
+    "stars_human": "180",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2101.12051",
+    "paper_name": "UM-AirFL",
+    "paper_url": "https://arxiv.org/abs/2101.12051",
+    "description": "Uses unit-modulus wireless transmission and phase alignment to aggregate federated gradients without channel amplitude inversion."
+  },
+  {
     "slug": "Sijing129/ISCC-FL",
     "url": "https://github.com/Sijing129/ISCC-FL",
     "stars": 40,
@@ -53,6 +75,17 @@
     "paper_name": "",
     "paper_url": "",
     "description": "Simulation code for Federated Learning with Over-the-Air Computation."
+  },
+  {
+    "slug": "ipc-lab/collaborative-inference-oac",
+    "url": "https://github.com/ipc-lab/collaborative-inference-oac",
+    "stars": 7,
+    "stars_human": "7",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2407.21151",
+    "paper_name": "Private-AirComp-Inference",
+    "paper_url": "https://arxiv.org/abs/2407.21151",
+    "description": "Enables collaborative multi-device edge inference over a shared wireless channel while protecting device models and inputs via over-the-air superposition."
   },
   {
     "slug": "selimfirat/oac-based-private-ensembles",
