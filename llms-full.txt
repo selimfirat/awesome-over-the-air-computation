@@ -2,22 +2,28 @@
 
 Repository: https://github.com/selimfirat/awesome-over-the-air-computation
 Last Updated: 2026-12-14
-Counts: 14 papers, 10 open-source repositories
+Counts: 20 papers, 10 open-source repositories
 Topics: over-the-air-computation, aircomp, federated-learning, edge-inference, wireless-communications, physical-layer-privacy, mimo, ris, awesome-list, machine-learning, research-papers, llms-txt, 6g
 
 Curated research papers, benchmarks, and open-source repositories on Over-the-Air Computation (AirComp) for wireless edge AI.
 
 ## Over-the-Air Edge Inference & Privacy
 
+### Spectrum Breathing: Protecting Over-the-Air Federated Learning Against Interference
+- Year: 2024 | Venue: IEEE Transactions on Wireless Communications | Citations: 41 | arXiv: 2305.05933 | DOI: 10.1109/twc.2024.3368197 | Added: 2026-12-14
+- Paper URL: https://arxiv.org/abs/2305.05933
+- PDF URL: https://arxiv.org/pdf/2305.05933
+- Summary: Adapts subcarrier allocation dynamically to defend analog over-the-air federated aggregation against adversarial jamming and interference.
+
 ### Over-the-Air Ensemble Inference with Model Privacy
-- Year: 2022 | Venue: IEEE International Symposium on Information Theory (ISIT) | Citations: 38 | arXiv: 2202.03129 | DOI: 10.1109/isit50566.2022.9834591
+- Year: 2022 | Venue: IEEE International Symposium on Information Theory (ISIT) | Citations: 38 | arXiv: 2202.03129 | DOI: 10.1109/isit50566.2022.9834591 | Added: 2026-12-14
 - Paper URL: https://arxiv.org/abs/2202.03129
 - PDF URL: https://arxiv.org/pdf/2202.03129
 - Code URL: https://github.com/selimfirat/oac-based-private-ensembles
 - Summary: Aggregates ensemble predictions from multiple wireless edge devices over the air while concealing individual model outputs.
 
 ### Private Collaborative Edge Inference via Over-the-Air Computation
-- Year: 2025 | Venue: IEEE Transactions on Machine Learning in Communications and Networking | Citations: 23 | arXiv: 2407.21151 | DOI: 10.1109/tmlcn.2025.3526551
+- Year: 2025 | Venue: IEEE Transactions on Machine Learning in Communications and Networking | Citations: 23 | arXiv: 2407.21151 | DOI: 10.1109/tmlcn.2025.3526551 | Added: 2026-12-14
 - Paper URL: https://arxiv.org/abs/2407.21151
 - PDF URL: https://arxiv.org/pdf/2407.21151
 - Code URL: https://github.com/ipc-lab/collaborative-inference-oac
@@ -26,51 +32,63 @@ Curated research papers, benchmarks, and open-source repositories on Over-the-Ai
 ## Over-the-Air Federated Learning (AirFL)
 
 ### Federated Learning via Over-the-Air Computation
-- Year: 2020 | Venue: IEEE Transactions on Wireless Communications | Citations: 1272 | arXiv: 1812.11750 | DOI: 10.1109/twc.2019.2961673
+- Year: 2020 | Venue: IEEE Transactions on Wireless Communications | Citations: 1272 | arXiv: 1812.11750 | DOI: 10.1109/twc.2019.2961673 | Added: 2026-12-14
 - Paper URL: https://arxiv.org/abs/1812.11750
 - PDF URL: https://arxiv.org/pdf/1812.11750
 - Summary: Formulates joint device selection and receive beamforming for fast global model aggregation via over-the-air computation.
 
 ### Broadband Analog Aggregation for Low-Latency Federated Edge Learning
-- Year: 2019 | Venue: IEEE Transactions on Wireless Communications | Citations: 934 | arXiv: 1812.11494 | DOI: 10.1109/twc.2019.2946245
+- Year: 2019 | Venue: IEEE Transactions on Wireless Communications | Citations: 934 | arXiv: 1812.11494 | DOI: 10.1109/twc.2019.2946245 | Added: 2026-12-14
 - Paper URL: https://arxiv.org/abs/1812.11494
 - PDF URL: https://arxiv.org/pdf/1812.11494
 - Summary: Introduces broadband analog aggregation across OFDM subcarriers with truncated channel inversion to cut federated edge learning latency.
 
 ### Massive Digital Over-the-Air Computation for Communication-Efficient Federated Edge Learning
-- Year: 2024 | Venue: IEEE Journal on Selected Areas in Communications | Citations: 83 | arXiv: 2405.15969 | DOI: 10.1109/jsac.2024.3431572
+- Year: 2024 | Venue: IEEE Journal on Selected Areas in Communications | Citations: 83 | arXiv: 2405.15969 | DOI: 10.1109/jsac.2024.3431572 | Added: 2026-12-14
 - Paper URL: https://arxiv.org/abs/2405.15969
 - PDF URL: https://arxiv.org/pdf/2405.15969
 - Code URL: https://github.com/liqiao19/MD-AirComp
 - Summary: Code for Massive Digital Over-the-Air Computation for Communication-Efficient Federated Edge Learning.
 
+### Over-the-air federated learning: Status quo, open challenges, and future directions
+- Year: 2024 | Venue: Fundamental Research | Citations: 74 | arXiv: 2307.00974 | DOI: 10.1016/j.fmre.2024.01.011 | Added: 2026-12-14
+- Paper URL: https://arxiv.org/abs/2307.00974
+- PDF URL: https://arxiv.org/pdf/2307.00974
+- Summary: Reviews convergence analysis, channel fading mitigation, and privacy trade-offs in analog over-the-air federated learning systems.
+
 ### Edge Federated Learning via Unit-Modulus Over-The-Air Computation
-- Year: 2022 | Venue: IEEE Transactions on Communications | Citations: 70 | arXiv: 2101.12051 | DOI: 10.1109/tcomm.2022.3153488
+- Year: 2022 | Venue: IEEE Transactions on Communications | Citations: 70 | arXiv: 2101.12051 | DOI: 10.1109/tcomm.2022.3153488 | Added: 2026-12-14
 - Paper URL: https://arxiv.org/abs/2101.12051
 - PDF URL: https://arxiv.org/pdf/2101.12051
 - Code URL: https://github.com/SIAT-INVS/CarlaFLCAV
 - Summary: Uses unit-modulus wireless transmission and phase alignment to aggregate federated gradients without channel amplitude inversion.
 
 ### Integrated Sensing, Communication, and Computation for Over-the-Air Federated Edge Learning
-- Year: 2025 | Venue: IEEE Transactions on Wireless Communications | Citations: 64 | DOI: 10.1109/twc.2025.3598997
+- Year: 2025 | Venue: IEEE Transactions on Wireless Communications | Citations: 64 | DOI: 10.1109/twc.2025.3598997 | Added: 2026-12-14
 - Paper URL: https://doi.org/10.1109/TWC.2025.3598997
 - Code URL: https://github.com/Sijing129/ISCC-FL
 - Summary: Code for Integrated Sensing, Communication, and Computation in Over-the-Air Federated Edge Learning.
 
 ### Federated Learning via Over-the-Air Computation With Statistical Channel State Information
-- Year: 2022 | Venue: IEEE Transactions on Wireless Communications | Citations: 52 | DOI: 10.1109/twc.2022.3175887
+- Year: 2022 | Venue: IEEE Transactions on Wireless Communications | Citations: 52 | DOI: 10.1109/twc.2022.3175887 | Added: 2026-12-14
 - Paper URL: https://doi.org/10.1109/twc.2022.3175887
 - Summary: Optimizes AirComp federated learning using only statistical CSI to lower channel estimation overhead.
 
+### Scalable Hierarchical Over-the-Air Federated Learning
+- Year: 2024 | Venue: IEEE Transactions on Wireless Communications | Citations: 40 | arXiv: 2211.16162 | DOI: 10.1109/twc.2024.3350923 | Added: 2026-12-14
+- Paper URL: https://arxiv.org/abs/2211.16162
+- PDF URL: https://arxiv.org/pdf/2211.16162
+- Summary: Organizes edge devices into multi-tier clusters that perform local over-the-air aggregation before relaying updates to a cloud server.
+
 ### Byzantine-Resilient Federated Machine Learning via Over-the-Air Computation
-- Year: 2021 | Venue: IEEE International Conference on Communications workshops | Citations: 32 | arXiv: 2105.10883 | DOI: 10.1109/iccworkshops50388.2021.9473694
+- Year: 2021 | Venue: IEEE International Conference on Communications workshops | Citations: 32 | arXiv: 2105.10883 | DOI: 10.1109/iccworkshops50388.2021.9473694 | Added: 2026-12-14
 - Paper URL: https://arxiv.org/abs/2105.10883
 - PDF URL: https://arxiv.org/pdf/2105.10883
 - Code URL: https://github.com/goldenBill/Byzantine_AirComp
 - Summary: Official code for Byzantine-Resilient Federated Machine Learning via Over-the-Air Computation.
 
 ### Federated Edge Learning with Misaligned Over-The-Air Computation
-- Year: 2021 | Venue: IEEE International Workshop on Signal Processing Advances in Wireless Communications (SPAWC) | Citations: 19 | arXiv: 2102.13604 | DOI: 10.1109/spawc51858.2021.9593155
+- Year: 2021 | Venue: IEEE International Workshop on Signal Processing Advances in Wireless Communications (SPAWC) | Citations: 19 | arXiv: 2102.13604 | DOI: 10.1109/spawc51858.2021.9593155 | Added: 2026-12-14
 - Paper URL: https://arxiv.org/abs/2102.13604
 - PDF URL: https://arxiv.org/pdf/2102.13604
 - Code URL: https://github.com/hku-icl/MisAlignedOAC
@@ -79,28 +97,46 @@ Curated research papers, benchmarks, and open-source repositories on Over-the-Ai
 ## Power Control, MIMO, RIS & Scaling Laws
 
 ### MIMO Over-the-Air Computation for High-Mobility Multimodal Sensing
-- Year: 2018 | Venue: IEEE Internet of Things Journal | Citations: 309 | arXiv: 1803.11129 | DOI: 10.1109/jiot.2018.2871070
+- Year: 2018 | Venue: IEEE Internet of Things Journal | Citations: 309 | arXiv: 1803.11129 | DOI: 10.1109/jiot.2018.2871070 | Added: 2026-12-14
 - Paper URL: https://arxiv.org/abs/1803.11129
 - PDF URL: https://arxiv.org/pdf/1803.11129
 - Summary: Designs spatial MIMO beamforming and equalization for simultaneous multimodal sensor fusion over the air.
 
 ### Optimized Power Control for Over-the-Air Computation in Fading Channels
-- Year: 2020 | Venue: IEEE Transactions on Wireless Communications | Citations: 296 | arXiv: 1906.06858 | DOI: 10.1109/twc.2020.3012287
+- Year: 2020 | Venue: IEEE Transactions on Wireless Communications | Citations: 296 | arXiv: 1906.06858 | DOI: 10.1109/twc.2020.3012287 | Added: 2026-12-14
 - Paper URL: https://arxiv.org/abs/1906.06858
 - PDF URL: https://arxiv.org/pdf/1906.06858
 - Summary: Derives optimal transmit power control and receive scaling policies minimizing AirComp mean-squared error under fading.
 
 ### Over-the-Air Computation Systems: Optimization, Analysis and Scaling Laws
-- Year: 2020 | Venue: IEEE Transactions on Wireless Communications | Citations: 293 | arXiv: 1909.00329 | DOI: 10.1109/twc.2020.2993703
+- Year: 2020 | Venue: IEEE Transactions on Wireless Communications | Citations: 293 | arXiv: 1909.00329 | DOI: 10.1109/twc.2020.2993703 | Added: 2026-12-14
 - Paper URL: https://arxiv.org/abs/1909.00329
 - PDF URL: https://arxiv.org/pdf/1909.00329
 - Summary: Analyzes computation MSE optimization and asymptotic device-scaling laws for wireless over-the-air computation systems.
 
+### A Survey on Over-the-Air Computation
+- Year: 2023 | Venue: IEEE Communications Surveys & Tutorials | Citations: 249 | arXiv: 2210.11350 | DOI: 10.1109/comst.2023.3264649 | Added: 2026-12-14
+- Paper URL: https://arxiv.org/abs/2210.11350
+- PDF URL: https://arxiv.org/pdf/2210.11350
+- Summary: Surveys waveform superposition theory, synchronization protocols, transceiver designs, and edge AI applications for over-the-air computation.
+
 ### Combating Interference for Over-the-Air Federated Learning: A Statistical Approach via RIS
-- Year: 2025 | Venue: IEEE Transactions on Signal Processing | Citations: 75 | arXiv: 2501.16081 | DOI: 10.1109/tsp.2025.3536023
+- Year: 2025 | Venue: IEEE Transactions on Signal Processing | Citations: 75 | arXiv: 2501.16081 | DOI: 10.1109/tsp.2025.3536023 | Added: 2026-12-14
 - Paper URL: https://arxiv.org/abs/2501.16081
 - PDF URL: https://arxiv.org/pdf/2501.16081
 - Summary: Uses reconfigurable intelligent surfaces with statistical channel knowledge to suppress interference in over-the-air federated learning.
+
+### IRS Assisted Federated Learning: A Broadband Over-the-Air Aggregation Approach
+- Year: 2024 | Venue: IEEE Transactions on Wireless Communications | Citations: 45 | arXiv: 2310.07405 | DOI: 10.1109/twc.2023.3313968 | Added: 2026-12-14
+- Paper URL: https://arxiv.org/abs/2310.07405
+- PDF URL: https://arxiv.org/pdf/2310.07405
+- Summary: Jointly optimizes intelligent reflecting surface phase shifts and broadband power allocation to reduce aggregation MSE in AirFL.
+
+### Joint Antenna Selection and Beamforming for Massive MIMO-Enabled Over-the-Air Federated Learning
+- Year: 2024 | Venue: IEEE Transactions on Wireless Communications | Citations: 40 | arXiv: 2305.17022 | DOI: 10.1109/twc.2024.3352504 | Added: 2026-12-14
+- Paper URL: https://arxiv.org/abs/2305.17022
+- PDF URL: https://arxiv.org/pdf/2305.17022
+- Summary: Combines receive antenna selection with beamforming design to reduce hardware overhead and aggregation error in massive MIMO AirFL.
 
 ## Open-Source Repositories
 
@@ -114,6 +150,11 @@ Curated research papers, benchmarks, and open-source repositories on Over-the-Ai
 - henrikhellstrom93/CoMAC-FL (henrikhellstrom93/CoMAC-FL) | Stars: 11 | Category: Simulation Toolkits | URL: https://github.com/henrikhellstrom93/CoMAC-FL | Simulation code for Federated Learning with Over-the-Air Computation.
 - ipc-lab/collaborative-inference-oac (ipc-lab/collaborative-inference-oac) | Stars: 7 | Category: Paper Implementations | URL: https://github.com/ipc-lab/collaborative-inference-oac | Official code for Private Collaborative Edge Inference via Over-the-Air Computation (IEEE TMLCN 2025).
 - selimfirat/oac-based-private-ensembles (selimfirat/oac-based-private-ensembles) | Stars: 3 | Category: Paper Implementations | URL: https://github.com/selimfirat/oac-based-private-ensembles | Official source code for Over-the-Air Ensemble Inference with Model Privacy (IEEE ISIT 2022).
+
+## Related Lists
+
+- Awesome Deep Joint Source-Channel Coding | URL: https://github.com/selimfirat/awesome-deep-jscc | Curated papers and code on end-to-end neural joint source-channel coding, generative JSCC, and digital semantic communications.
+- Awesome Neural Channel Coding | URL: https://github.com/selimfirat/awesome-neural-channel-coding | Curated papers and open-source implementations on neural decoders, error correction code transformers, and learned channel codes.
 
 ## Frequently Asked Questions
 

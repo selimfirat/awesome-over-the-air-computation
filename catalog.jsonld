@@ -96,6 +96,27 @@
     {
       "@type": "ScholarlyArticle",
       "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#paper-1",
+      "name": "Spectrum Breathing: Protecting Over-the-Air Federated Learning Against Interference",
+      "headline": "Spectrum Breathing: Protecting Over-the-Air Federated Learning Against Interference",
+      "datePublished": "2024",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#dataset"
+      },
+      "about": "Over-the-Air Edge Inference & Privacy",
+      "description": "Adapts subcarrier allocation dynamically to defend analog over-the-air federated aggregation against adversarial jamming and interference.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 41
+      },
+      "url": "https://arxiv.org/abs/2305.05933",
+      "sameAs": "https://arxiv.org/abs/2305.05933",
+      "identifier": "https://doi.org/10.1109/twc.2024.3368197",
+      "publication": "IEEE Transactions on Wireless Communications"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#paper-2",
       "name": "Over-the-Air Ensemble Inference with Model Privacy",
       "headline": "Over-the-Air Ensemble Inference with Model Privacy",
       "datePublished": "2022",
@@ -117,7 +138,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#paper-2",
+      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#paper-3",
       "name": "Private Collaborative Edge Inference via Over-the-Air Computation",
       "headline": "Private Collaborative Edge Inference via Over-the-Air Computation",
       "datePublished": "2025",
@@ -139,7 +160,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#paper-3",
+      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#paper-4",
       "name": "Federated Learning via Over-the-Air Computation",
       "headline": "Federated Learning via Over-the-Air Computation",
       "datePublished": "2020",
@@ -160,7 +181,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#paper-4",
+      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#paper-5",
       "name": "Broadband Analog Aggregation for Low-Latency Federated Edge Learning",
       "headline": "Broadband Analog Aggregation for Low-Latency Federated Edge Learning",
       "datePublished": "2019",
@@ -181,7 +202,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#paper-5",
+      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#paper-6",
       "name": "Massive Digital Over-the-Air Computation for Communication-Efficient Federated Edge Learning",
       "headline": "Massive Digital Over-the-Air Computation for Communication-Efficient Federated Edge Learning",
       "datePublished": "2024",
@@ -203,7 +224,28 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#paper-6",
+      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#paper-7",
+      "name": "Over-the-air federated learning: Status quo, open challenges, and future directions",
+      "headline": "Over-the-air federated learning: Status quo, open challenges, and future directions",
+      "datePublished": "2024",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#dataset"
+      },
+      "about": "Over-the-Air Federated Learning (AirFL)",
+      "description": "Reviews convergence analysis, channel fading mitigation, and privacy trade-offs in analog over-the-air federated learning systems.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 74
+      },
+      "url": "https://arxiv.org/abs/2307.00974",
+      "sameAs": "https://arxiv.org/abs/2307.00974",
+      "identifier": "https://doi.org/10.1016/j.fmre.2024.01.011",
+      "publication": "Fundamental Research"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#paper-8",
       "name": "Edge Federated Learning via Unit-Modulus Over-The-Air Computation",
       "headline": "Edge Federated Learning via Unit-Modulus Over-The-Air Computation",
       "datePublished": "2022",
@@ -225,7 +267,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#paper-7",
+      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#paper-9",
       "name": "Integrated Sensing, Communication, and Computation for Over-the-Air Federated Edge Learning",
       "headline": "Integrated Sensing, Communication, and Computation for Over-the-Air Federated Edge Learning",
       "datePublished": "2025",
@@ -247,7 +289,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#paper-8",
+      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#paper-10",
       "name": "Federated Learning via Over-the-Air Computation With Statistical Channel State Information",
       "headline": "Federated Learning via Over-the-Air Computation With Statistical Channel State Information",
       "datePublished": "2022",
@@ -268,7 +310,28 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#paper-9",
+      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#paper-11",
+      "name": "Scalable Hierarchical Over-the-Air Federated Learning",
+      "headline": "Scalable Hierarchical Over-the-Air Federated Learning",
+      "datePublished": "2024",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#dataset"
+      },
+      "about": "Over-the-Air Federated Learning (AirFL)",
+      "description": "Organizes edge devices into multi-tier clusters that perform local over-the-air aggregation before relaying updates to a cloud server.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 40
+      },
+      "url": "https://arxiv.org/abs/2211.16162",
+      "sameAs": "https://arxiv.org/abs/2211.16162",
+      "identifier": "https://doi.org/10.1109/twc.2024.3350923",
+      "publication": "IEEE Transactions on Wireless Communications"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#paper-12",
       "name": "Byzantine-Resilient Federated Machine Learning via Over-the-Air Computation",
       "headline": "Byzantine-Resilient Federated Machine Learning via Over-the-Air Computation",
       "datePublished": "2021",
@@ -290,7 +353,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#paper-10",
+      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#paper-13",
       "name": "Federated Edge Learning with Misaligned Over-The-Air Computation",
       "headline": "Federated Edge Learning with Misaligned Over-The-Air Computation",
       "datePublished": "2021",
@@ -312,7 +375,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#paper-11",
+      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#paper-14",
       "name": "MIMO Over-the-Air Computation for High-Mobility Multimodal Sensing",
       "headline": "MIMO Over-the-Air Computation for High-Mobility Multimodal Sensing",
       "datePublished": "2018",
@@ -333,7 +396,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#paper-12",
+      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#paper-15",
       "name": "Optimized Power Control for Over-the-Air Computation in Fading Channels",
       "headline": "Optimized Power Control for Over-the-Air Computation in Fading Channels",
       "datePublished": "2020",
@@ -354,7 +417,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#paper-13",
+      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#paper-16",
       "name": "Over-the-Air Computation Systems: Optimization, Analysis and Scaling Laws",
       "headline": "Over-the-Air Computation Systems: Optimization, Analysis and Scaling Laws",
       "datePublished": "2020",
@@ -375,7 +438,28 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#paper-14",
+      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#paper-17",
+      "name": "A Survey on Over-the-Air Computation",
+      "headline": "A Survey on Over-the-Air Computation",
+      "datePublished": "2023",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#dataset"
+      },
+      "about": "Power Control, MIMO, RIS & Scaling Laws",
+      "description": "Surveys waveform superposition theory, synchronization protocols, transceiver designs, and edge AI applications for over-the-air computation.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 249
+      },
+      "url": "https://arxiv.org/abs/2210.11350",
+      "sameAs": "https://arxiv.org/abs/2210.11350",
+      "identifier": "https://doi.org/10.1109/comst.2023.3264649",
+      "publication": "IEEE Communications Surveys & Tutorials"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#paper-18",
       "name": "Combating Interference for Over-the-Air Federated Learning: A Statistical Approach via RIS",
       "headline": "Combating Interference for Over-the-Air Federated Learning: A Statistical Approach via RIS",
       "datePublished": "2025",
@@ -393,6 +477,48 @@
       "sameAs": "https://arxiv.org/abs/2501.16081",
       "identifier": "https://doi.org/10.1109/tsp.2025.3536023",
       "publication": "IEEE Transactions on Signal Processing"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#paper-19",
+      "name": "IRS Assisted Federated Learning: A Broadband Over-the-Air Aggregation Approach",
+      "headline": "IRS Assisted Federated Learning: A Broadband Over-the-Air Aggregation Approach",
+      "datePublished": "2024",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#dataset"
+      },
+      "about": "Power Control, MIMO, RIS & Scaling Laws",
+      "description": "Jointly optimizes intelligent reflecting surface phase shifts and broadband power allocation to reduce aggregation MSE in AirFL.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 45
+      },
+      "url": "https://arxiv.org/abs/2310.07405",
+      "sameAs": "https://arxiv.org/abs/2310.07405",
+      "identifier": "https://doi.org/10.1109/twc.2023.3313968",
+      "publication": "IEEE Transactions on Wireless Communications"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#paper-20",
+      "name": "Joint Antenna Selection and Beamforming for Massive MIMO-Enabled Over-the-Air Federated Learning",
+      "headline": "Joint Antenna Selection and Beamforming for Massive MIMO-Enabled Over-the-Air Federated Learning",
+      "datePublished": "2024",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-over-the-air-computation#dataset"
+      },
+      "about": "Power Control, MIMO, RIS & Scaling Laws",
+      "description": "Combines receive antenna selection with beamforming design to reduce hardware overhead and aggregation error in massive MIMO AirFL.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 40
+      },
+      "url": "https://arxiv.org/abs/2305.17022",
+      "sameAs": "https://arxiv.org/abs/2305.17022",
+      "identifier": "https://doi.org/10.1109/twc.2024.3352504",
+      "publication": "IEEE Transactions on Wireless Communications"
     },
     {
       "@type": "SoftwareSourceCode",
