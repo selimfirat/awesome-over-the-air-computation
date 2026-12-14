@@ -5,7 +5,7 @@
   <link href="https://raw.githubusercontent.com/selimfirat/awesome-over-the-air-computation/main/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://github.com/selimfirat/awesome-over-the-air-computation" rel="alternate" type="text/html"/>
   <id>https://github.com/selimfirat/awesome-over-the-air-computation/feed.xml</id>
-  <updated>2026-12-14T06:31:21Z</updated>
+  <updated>2026-12-14T20:06:42Z</updated>
   <entry>
     <title>Combating Interference for Over-the-Air Federated Learning: A Statistical Approach via RIS</title>
     <link href="https://doi.org/10.1109/tsp.2025.3536023" rel="alternate"/>
@@ -22,15 +22,6 @@
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Over-the-Air Federated Learning (AirFL)"/>
     <summary>Jointly optimizes radar sensing waveforms and analog over-the-air gradient aggregation beams for dual-functional federated edge learning. Venue: IEEE Transactions on Wireless Communications (2025) | Citations: 64 | Code: https://github.com/alipourkarimi/ISAC_LLM</summary>
-    <author><name>Dingzhu Wen, Sijing Xie, Xiaowen Cao, Yuanhao Cui, Jie Xu et al.</name></author>
-  </entry>
-  <entry>
-    <title>Integrated Sensing, Communication, and Computation for Over-the-Air Federated Edge Learning</title>
-    <link href="https://doi.org/10.1109/twc.2025.3598997" rel="alternate"/>
-    <id>https://github.com/selimfirat/awesome-over-the-air-computation#doi:10.1109/twc.2025.3598997</id>
-    <updated>2026-12-14T00:00:00Z</updated>
-    <category term="Over-the-Air Federated Learning (AirFL)"/>
-    <summary>Code for Integrated Sensing, Communication, and Computation in Over-the-Air Federated Edge Learning. Venue: IEEE Transactions on Wireless Communications (2025) | Citations: 64 | Code: https://github.com/Sijing129/ISCC-FL</summary>
     <author><name>Dingzhu Wen, Sijing Xie, Xiaowen Cao, Yuanhao Cui, Jie Xu et al.</name></author>
   </entry>
   <entry>
@@ -56,7 +47,7 @@
     <link href="https://doi.org/10.1109/jsac.2025.3560046" rel="alternate"/>
     <id>https://github.com/selimfirat/awesome-over-the-air-computation#arxiv:2503.18284</id>
     <updated>2026-12-14T00:00:00Z</updated>
-    <category term="Over-the-Air Edge Inference &amp; Privacy"/>
+    <category term="Over-the-Air Federated Learning (AirFL)"/>
     <summary>Combines physical-layer authentication with robust analog aggregation to mitigate Byzantine poisoning attacks in over-the-air federated learning. Venue: IEEE Journal on Selected Areas in Communications (2025) | Citations: 23</summary>
     <author><name>Jiacheng Yao, Wei Shi, Wei Xu, Zhaohui Yang, Arnold Lee Swindlehurst et al.</name></author>
   </entry>
@@ -92,7 +83,7 @@
     <link href="https://doi.org/10.1109/twc.2024.3368197" rel="alternate"/>
     <id>https://github.com/selimfirat/awesome-over-the-air-computation#arxiv:2305.05933</id>
     <updated>2026-12-14T00:00:00Z</updated>
-    <category term="Over-the-Air Edge Inference &amp; Privacy"/>
+    <category term="Over-the-Air Federated Learning (AirFL)"/>
     <summary>Adapts subcarrier allocation dynamically to defend analog over-the-air federated aggregation against adversarial jamming and interference. Venue: IEEE Transactions on Wireless Communications (2024) | Citations: 41</summary>
     <author><name>Zhanwei Wang, Kaibin Huang, Yonina C. Eldar</name></author>
   </entry>
@@ -174,7 +165,7 @@
     <id>https://github.com/selimfirat/awesome-over-the-air-computation#arxiv:1812.11750</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Over-the-Air Federated Learning (AirFL)"/>
-    <summary>Formulates joint device selection and receive beamforming for fast global model aggregation via over-the-air computation. Venue: IEEE Transactions on Wireless Communications (2020) | Citations: 1272</summary>
+    <summary>Formulates joint device selection and receive beamforming for fast global model aggregation via over-the-air computation. Venue: IEEE Transactions on Wireless Communications (2020) | Citations: 1273</summary>
     <author><name>Kai Yang, Tao Jiang, Yuanming Shi, Zhi Jun Ding</name></author>
   </entry>
   <entry>

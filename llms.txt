@@ -1,6 +1,6 @@
 # Awesome Over-the-Air Computation
 
-> Curated research papers, benchmarks, and open-source repositories on Over-the-Air Computation (AirComp) for wireless edge AI. Maintained at https://github.com/selimfirat/awesome-over-the-air-computation (23 papers, 11 open-source repositories; updated 2026-12-14).
+> Curated research papers, benchmarks, and open-source repositories on Over-the-Air Computation (AirComp) for wireless edge AI. Maintained at https://github.com/selimfirat/awesome-over-the-air-computation (22 papers, 11 open-source repositories; updated 2026-12-14).
 
 ## Machine-Readable Endpoints
 
@@ -14,8 +14,8 @@
 
 ## Taxonomy & Scope
 
-- **Over-the-Air Edge Inference & Privacy**: 4 papers
-- **Over-the-Air Federated Learning (AirFL)**: 11 papers
+- **Over-the-Air Edge Inference & Privacy**: 2 papers
+- **Over-the-Air Federated Learning (AirFL)**: 12 papers
 - **Power Control, MIMO, RIS & Scaling Laws**: 8 papers
 
 Inclusion criteria:
@@ -26,7 +26,7 @@ Inclusion criteria:
 
 ## Highest-Cited Papers
 
-- [Federated Learning via Over-the-Air Computation](https://doi.org/10.1109/twc.2019.2961673) (2020, IEEE Transactions on Wireless Communications, 1272 citations): Formulates joint device selection and receive beamforming for fast global model aggregation via over-the-air computation.
+- [Federated Learning via Over-the-Air Computation](https://doi.org/10.1109/twc.2019.2961673) (2020, IEEE Transactions on Wireless Communications, 1273 citations): Formulates joint device selection and receive beamforming for fast global model aggregation via over-the-air computation.
 - [Broadband Analog Aggregation for Low-Latency Federated Edge Learning](https://doi.org/10.1109/twc.2019.2946245) (2019, IEEE Transactions on Wireless Communications, 934 citations): Introduces broadband analog aggregation across OFDM subcarriers with truncated channel inversion to cut federated edge learning latency.
 - [MIMO Over-the-Air Computation for High-Mobility Multimodal Sensing](https://doi.org/10.1109/jiot.2018.2871070) (2018, IEEE Internet of Things Journal, 309 citations): Designs spatial MIMO beamforming and equalization for simultaneous multimodal sensor fusion over the air.
 - [Optimized Power Control for Over-the-Air Computation in Fading Channels](https://doi.org/10.1109/twc.2020.3012287) (2020, IEEE Transactions on Wireless Communications, 296 citations): Derives optimal transmit power control and receive scaling policies minimizing AirComp mean-squared error under fading.
@@ -41,7 +41,7 @@ Inclusion criteria:
 
 - [NVlabs/sionna](https://github.com/NVlabs/sionna) (1752 stars, Simulation Toolkits): GPU-accelerated open-source library for physical-layer wireless communication research.
 - [SIAT-INVS/CarlaFLCAV](https://github.com/SIAT-INVS/CarlaFLCAV) (180 stars, Paper Implementations): Uses unit-modulus wireless transmission and phase alignment to aggregate federated gradients without channel amplitude inversion.
-- [ipc-lab/kaira](https://github.com/ipc-lab/kaira) (63 stars, Simulation Toolkits): PyTorch-based toolkit for simulating wireless channels and physical-layer machine learning systems.
+- [ipc-lab/kaira](https://github.com/ipc-lab/kaira) (64 stars, Simulation Toolkits): PyTorch-based toolkit for simulating wireless channels and physical-layer machine learning systems.
 - [Sijing129/ISCC-FL](https://github.com/Sijing129/ISCC-FL) (40 stars, Paper Implementations): Code for Integrated Sensing, Communication, and Computation in Over-the-Air Federated Edge Learning.
 - [hku-icl/MisAlignedOAC](https://github.com/hku-icl/MisAlignedOAC) (28 stars, Paper Implementations): Official code for Federated Edge Learning with Misaligned Over-The-Air Computation.
 - [goldenBill/Byzantine_AirComp](https://github.com/goldenBill/Byzantine_AirComp) (26 stars, Paper Implementations): Official code for Byzantine-Resilient Federated Machine Learning via Over-the-Air Computation.

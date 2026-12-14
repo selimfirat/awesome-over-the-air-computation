@@ -2,18 +2,12 @@
 
 Repository: https://github.com/selimfirat/awesome-over-the-air-computation
 Last Updated: 2026-12-14
-Counts: 23 papers, 11 open-source repositories
+Counts: 22 papers, 11 open-source repositories
 Topics: over-the-air-computation, aircomp, federated-learning, edge-inference, wireless-communications, physical-layer-privacy, mimo, ris, awesome-list, machine-learning, research-papers, llms-txt, 6g
 
 Curated research papers, benchmarks, and open-source repositories on Over-the-Air Computation (AirComp) for wireless edge AI.
 
 ## Over-the-Air Edge Inference & Privacy
-
-### Spectrum Breathing: Protecting Over-the-Air Federated Learning Against Interference
-- Year: 2024 | Venue: IEEE Transactions on Wireless Communications | Citations: 41 | arXiv: 2305.05933 | DOI: 10.1109/twc.2024.3368197 | Added: 2026-12-14
-- Paper URL: https://doi.org/10.1109/twc.2024.3368197
-- PDF URL: https://arxiv.org/pdf/2305.05933
-- Summary: Adapts subcarrier allocation dynamically to defend analog over-the-air federated aggregation against adversarial jamming and interference.
 
 ### Over-the-Air Ensemble Inference with Model Privacy
 - Year: 2022 | Venue: IEEE International Symposium on Information Theory (ISIT) | Citations: 38 | arXiv: 2202.03129 | DOI: 10.1109/isit50566.2022.9834591 | Added: 2026-12-14
@@ -21,12 +15,6 @@ Curated research papers, benchmarks, and open-source repositories on Over-the-Ai
 - PDF URL: https://arxiv.org/pdf/2202.03129
 - Code URL: https://github.com/selimfirat/oac-based-private-ensembles
 - Summary: Aggregates ensemble predictions from multiple wireless edge devices over the air while concealing individual model outputs.
-
-### Byzantine-Resilient Over-the-Air Federated Learning Under Zero-Trust Architecture
-- Year: 2025 | Venue: IEEE Journal on Selected Areas in Communications | Citations: 23 | arXiv: 2503.18284 | DOI: 10.1109/jsac.2025.3560046 | Added: 2026-12-14
-- Paper URL: https://doi.org/10.1109/jsac.2025.3560046
-- PDF URL: https://arxiv.org/pdf/2503.18284
-- Summary: Combines physical-layer authentication with robust analog aggregation to mitigate Byzantine poisoning attacks in over-the-air federated learning.
 
 ### Private Collaborative Edge Inference via Over-the-Air Computation
 - Year: 2025 | Venue: IEEE Transactions on Machine Learning in Communications and Networking | Citations: 23 | arXiv: 2407.21151 | DOI: 10.1109/tmlcn.2025.3526551 | Added: 2026-12-14
@@ -38,7 +26,7 @@ Curated research papers, benchmarks, and open-source repositories on Over-the-Ai
 ## Over-the-Air Federated Learning (AirFL)
 
 ### Federated Learning via Over-the-Air Computation
-- Year: 2020 | Venue: IEEE Transactions on Wireless Communications | Citations: 1272 | arXiv: 1812.11750 | DOI: 10.1109/twc.2019.2961673 | Added: 2026-12-14
+- Year: 2020 | Venue: IEEE Transactions on Wireless Communications | Citations: 1273 | arXiv: 1812.11750 | DOI: 10.1109/twc.2019.2961673 | Added: 2026-12-14
 - Paper URL: https://doi.org/10.1109/twc.2019.2961673
 - PDF URL: https://arxiv.org/pdf/1812.11750
 - Summary: Formulates joint device selection and receive beamforming for fast global model aggregation via over-the-air computation.
@@ -76,16 +64,16 @@ Curated research papers, benchmarks, and open-source repositories on Over-the-Ai
 - Code URL: https://github.com/alipourkarimi/ISAC_LLM
 - Summary: Jointly optimizes radar sensing waveforms and analog over-the-air gradient aggregation beams for dual-functional federated edge learning.
 
-### Integrated Sensing, Communication, and Computation for Over-the-Air Federated Edge Learning
-- Year: 2025 | Venue: IEEE Transactions on Wireless Communications | Citations: 64 | DOI: 10.1109/twc.2025.3598997 | Added: 2026-12-14
-- Paper URL: https://doi.org/10.1109/twc.2025.3598997
-- Code URL: https://github.com/Sijing129/ISCC-FL
-- Summary: Code for Integrated Sensing, Communication, and Computation in Over-the-Air Federated Edge Learning.
-
 ### Federated Learning via Over-the-Air Computation With Statistical Channel State Information
 - Year: 2022 | Venue: IEEE Transactions on Wireless Communications | Citations: 52 | DOI: 10.1109/twc.2022.3175887 | Added: 2026-12-14
 - Paper URL: https://doi.org/10.1109/twc.2022.3175887
 - Summary: Optimizes AirComp federated learning using only statistical CSI to lower channel estimation overhead.
+
+### Spectrum Breathing: Protecting Over-the-Air Federated Learning Against Interference
+- Year: 2024 | Venue: IEEE Transactions on Wireless Communications | Citations: 41 | arXiv: 2305.05933 | DOI: 10.1109/twc.2024.3368197 | Added: 2026-12-14
+- Paper URL: https://doi.org/10.1109/twc.2024.3368197
+- PDF URL: https://arxiv.org/pdf/2305.05933
+- Summary: Adapts subcarrier allocation dynamically to defend analog over-the-air federated aggregation against adversarial jamming and interference.
 
 ### Scalable Hierarchical Over-the-Air Federated Learning
 - Year: 2024 | Venue: IEEE Transactions on Wireless Communications | Citations: 40 | arXiv: 2211.16162 | DOI: 10.1109/twc.2024.3350923 | Added: 2026-12-14
@@ -99,6 +87,12 @@ Curated research papers, benchmarks, and open-source repositories on Over-the-Ai
 - PDF URL: https://arxiv.org/pdf/2105.10883
 - Code URL: https://github.com/goldenBill/Byzantine_AirComp
 - Summary: Official code for Byzantine-Resilient Federated Machine Learning via Over-the-Air Computation.
+
+### Byzantine-Resilient Over-the-Air Federated Learning Under Zero-Trust Architecture
+- Year: 2025 | Venue: IEEE Journal on Selected Areas in Communications | Citations: 23 | arXiv: 2503.18284 | DOI: 10.1109/jsac.2025.3560046 | Added: 2026-12-14
+- Paper URL: https://doi.org/10.1109/jsac.2025.3560046
+- PDF URL: https://arxiv.org/pdf/2503.18284
+- Summary: Combines physical-layer authentication with robust analog aggregation to mitigate Byzantine poisoning attacks in over-the-air federated learning.
 
 ### Federated Edge Learning with Misaligned Over-The-Air Computation
 - Year: 2021 | Venue: IEEE International Workshop on Signal Processing Advances in Wireless Communications (SPAWC) | Citations: 19 | arXiv: 2102.13604 | DOI: 10.1109/spawc51858.2021.9593155 | Added: 2026-12-14
@@ -161,7 +155,7 @@ Curated research papers, benchmarks, and open-source repositories on Over-the-Ai
 
 - NVlabs/sionna (NVlabs/sionna) | Stars: 1752 | Category: Simulation Toolkits | URL: https://github.com/NVlabs/sionna | GPU-accelerated open-source library for physical-layer wireless communication research.
 - SIAT-INVS/CarlaFLCAV (SIAT-INVS/CarlaFLCAV) | Stars: 180 | Category: Paper Implementations | URL: https://github.com/SIAT-INVS/CarlaFLCAV | Uses unit-modulus wireless transmission and phase alignment to aggregate federated gradients without channel amplitude inversion.
-- ipc-lab/kaira (ipc-lab/kaira) | Stars: 63 | Category: Simulation Toolkits | URL: https://github.com/ipc-lab/kaira | PyTorch-based toolkit for simulating wireless channels and physical-layer machine learning systems.
+- ipc-lab/kaira (ipc-lab/kaira) | Stars: 64 | Category: Simulation Toolkits | URL: https://github.com/ipc-lab/kaira | PyTorch-based toolkit for simulating wireless channels and physical-layer machine learning systems.
 - Sijing129/ISCC-FL (Sijing129/ISCC-FL) | Stars: 40 | Category: Paper Implementations | URL: https://github.com/Sijing129/ISCC-FL | Code for Integrated Sensing, Communication, and Computation in Over-the-Air Federated Edge Learning.
 - hku-icl/MisAlignedOAC (hku-icl/MisAlignedOAC) | Stars: 28 | Category: Paper Implementations | URL: https://github.com/hku-icl/MisAlignedOAC | Official code for Federated Edge Learning with Misaligned Over-The-Air Computation.
 - goldenBill/Byzantine_AirComp (goldenBill/Byzantine_AirComp) | Stars: 26 | Category: Paper Implementations | URL: https://github.com/goldenBill/Byzantine_AirComp | Official code for Byzantine-Resilient Federated Machine Learning via Over-the-Air Computation.

@@ -118,6 +118,8 @@ def validate_offline(repo_root: Path) -> Tuple[List[str], List[str]]:
     readme_text = readme_path.read_text(encoding="utf-8")
 
     seen_keys = set()
+    seen_norm_titles: Dict[str, str] = {}
+    seen_pub_dois: Dict[str, str] = {}
     req_paper_fields = ("key", "title", "authors", "year", "citations", "url", "category", "summary")
     for idx, item in enumerate(papers):
         k = item.get("key")
@@ -127,6 +129,18 @@ def validate_offline(repo_root: Path) -> Tuple[List[str], List[str]]:
         if k in seen_keys:
             errors.append(f"papers.json: duplicate key '{k}'")
         seen_keys.add(k)
+        nt = normalize_title(item.get("title", ""))
+        if nt:
+            if nt in seen_norm_titles:
+                errors.append(f"papers.json: duplicate normalized title '{item.get('title')}' ({seen_norm_titles[nt]} vs {k})")
+            else:
+                seen_norm_titles[nt] = k
+        pdoi = (item.get("doi") or "").strip().lower()
+        if pdoi and not pdoi.startswith("10.48550/arxiv."):
+            if pdoi in seen_pub_dois:
+                errors.append(f"papers.json: duplicate publisher DOI '{pdoi}' ({seen_pub_dois[pdoi]} vs {k})")
+            else:
+                seen_pub_dois[pdoi] = k
         for field in req_paper_fields:
             if field not in item or item[field] is None or item[field] == "":
                 errors.append(f"papers.json[{k}]: missing or empty '{field}'")
