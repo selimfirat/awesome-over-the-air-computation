@@ -1,6 +1,6 @@
 # Awesome Over-the-Air Computation
 
-> Curated research papers, benchmarks, and open-source repositories on Over-the-Air Computation (AirComp) for wireless edge AI. Maintained at https://github.com/selimfirat/awesome-over-the-air-computation (22 papers, 10 open-source repositories; updated 2026-12-14).
+> Curated research papers, benchmarks, and open-source repositories on Over-the-Air Computation (AirComp) for wireless edge AI. Maintained at https://github.com/selimfirat/awesome-over-the-air-computation (44 papers, 11 open-source repositories; updated 2026-12-18).
 
 ## Machine-Readable Endpoints
 
@@ -14,9 +14,9 @@
 
 ## Taxonomy & Scope
 
-- **Over-the-Air Edge Inference & Privacy**: 2 papers
-- **Over-the-Air Federated Learning (AirFL)**: 12 papers
-- **Power Control, MIMO, RIS & Scaling Laws**: 8 papers
+- **Over-the-Air Edge Inference & Privacy**: 6 papers
+- **Over-the-Air Federated Learning (AirFL)**: 18 papers
+- **Power Control, MIMO, RIS & Scaling Laws**: 20 papers
 
 Inclusion criteria:
 - Over-the-air computation (AirComp) exploiting wireless waveform superposition for distributed function computation
@@ -26,20 +26,20 @@ Inclusion criteria:
 
 ## Highest-Cited Papers
 
-- [Federated Learning via Over-the-Air Computation](https://doi.org/10.1109/twc.2019.2961673) (2020, IEEE Transactions on Wireless Communications, 1273 citations): Formulates joint device selection and receive beamforming for fast global model aggregation via over-the-air computation.
-- [Broadband Analog Aggregation for Low-Latency Federated Edge Learning](https://doi.org/10.1109/twc.2019.2946245) (2019, IEEE Transactions on Wireless Communications, 934 citations): Introduces broadband analog aggregation across OFDM subcarriers with truncated channel inversion to cut federated edge learning latency.
-- [MIMO Over-the-Air Computation for High-Mobility Multimodal Sensing](https://doi.org/10.1109/jiot.2018.2871070) (2018, IEEE Internet of Things Journal, 309 citations): Designs spatial MIMO beamforming and equalization for simultaneous multimodal sensor fusion over the air.
-- [Optimized Power Control for Over-the-Air Computation in Fading Channels](https://doi.org/10.1109/twc.2020.3012287) (2020, IEEE Transactions on Wireless Communications, 296 citations): Derives optimal transmit power control and receive scaling policies minimizing AirComp mean-squared error under fading.
+- [Federated Learning via Over-the-Air Computation](https://doi.org/10.1109/twc.2019.2961673) (2020, IEEE Transactions on Wireless Communications, 1278 citations): Formulates joint device selection and receive beamforming for fast global model aggregation via over-the-air computation.
+- [Broadband Analog Aggregation for Low-Latency Federated Edge Learning](https://doi.org/10.1109/twc.2019.2946245) (2019, IEEE Transactions on Wireless Communications, 939 citations): Introduces broadband analog aggregation across OFDM subcarriers with truncated channel inversion to cut federated edge learning latency.
+- [MIMO Over-the-Air Computation for High-Mobility Multimodal Sensing](https://doi.org/10.1109/jiot.2018.2871070) (2018, IEEE Internet of Things Journal, 310 citations): Designs spatial MIMO beamforming and equalization for simultaneous multimodal sensor fusion over the air.
+- [Optimized Power Control for Over-the-Air Computation in Fading Channels](https://doi.org/10.1109/twc.2020.3012287) (2020, IEEE Transactions on Wireless Communications, 297 citations): Derives optimal transmit power control and receive scaling policies minimizing AirComp mean-squared error under fading.
 - [Over-the-Air Computation Systems: Optimization, Analysis and Scaling Laws](https://doi.org/10.1109/twc.2020.2993703) (2020, IEEE Transactions on Wireless Communications, 293 citations): Analyzes computation MSE optimization and asymptotic device-scaling laws for wireless over-the-air computation systems.
-- [A Survey on Over-the-Air Computation](https://doi.org/10.1109/comst.2023.3264649) (2023, IEEE Communications Surveys & Tutorials, 249 citations): Surveys waveform superposition theory, synchronization protocols, transceiver designs, and edge AI applications for over-the-air computation.
+- [A Survey on Over-the-Air Computation](https://doi.org/10.1109/comst.2023.3264649) (2023, IEEE Communications Surveys & Tutorials, 251 citations): Surveys waveform superposition theory, synchronization protocols, transceiver designs, and edge AI applications for over-the-air computation.
 - [Massive Digital Over-the-Air Computation for Communication-Efficient Federated Edge Learning](https://doi.org/10.1109/jsac.2024.3431572) (2024, IEEE Journal on Selected Areas in Communications, 83 citations): Code for Massive Digital Over-the-Air Computation for Communication-Efficient Federated Edge Learning.
-- [Combating Interference for Over-the-Air Federated Learning: A Statistical Approach via RIS](https://doi.org/10.1109/tsp.2025.3536023) (2025, IEEE Transactions on Signal Processing, 75 citations): Uses reconfigurable intelligent surfaces with statistical channel knowledge to suppress interference in over-the-air federated learning.
-- [Over-the-air federated learning: Status quo, open challenges, and future directions](https://doi.org/10.1016/j.fmre.2024.01.011) (2024, Fundamental Research, 74 citations): Reviews convergence analysis, channel fading mitigation, and privacy trade-offs in analog over-the-air federated learning systems.
+- [Combating Interference for Over-the-Air Federated Learning: A Statistical Approach via RIS](https://doi.org/10.1109/tsp.2025.3536023) (2025, IEEE Transactions on Signal Processing, 76 citations): Uses reconfigurable intelligent surfaces with statistical channel knowledge to suppress interference in over-the-air federated learning.
+- [Over-the-air federated learning: Status quo, open challenges, and future directions](https://doi.org/10.1016/j.fmre.2024.01.011) (2024, Fundamental Research, 76 citations): Reviews convergence analysis, channel fading mitigation, and privacy trade-offs in analog over-the-air federated learning systems.
 - [Edge Federated Learning via Unit-Modulus Over-The-Air Computation](https://doi.org/10.1109/tcomm.2022.3153488) (2022, IEEE Transactions on Communications, 70 citations): Uses unit-modulus wireless transmission and phase alignment to aggregate federated gradients without channel amplitude inversion.
 
 ## Top Open-Source Repositories
 
-- [NVlabs/sionna](https://github.com/NVlabs/sionna) (1752 stars, Simulation Toolkits): GPU-accelerated open-source library for physical-layer wireless communication research.
+- [NVlabs/sionna](https://github.com/NVlabs/sionna) (1763 stars, Simulation Toolkits): GPU-accelerated open-source library for physical-layer wireless communication research.
 - [SIAT-INVS/CarlaFLCAV](https://github.com/SIAT-INVS/CarlaFLCAV) (180 stars, Paper Implementations): Uses unit-modulus wireless transmission and phase alignment to aggregate federated gradients without channel amplitude inversion.
 - [ipc-lab/kaira](https://github.com/ipc-lab/kaira) (64 stars, Simulation Toolkits): PyTorch-based toolkit for simulating wireless channels and physical-layer machine learning systems.
 - [Sijing129/ISCC-FL](https://github.com/Sijing129/ISCC-FL) (40 stars, Paper Implementations): Code for Integrated Sensing, Communication, and Computation in Over-the-Air Federated Edge Learning.

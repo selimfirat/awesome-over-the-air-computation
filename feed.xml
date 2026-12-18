@@ -5,14 +5,212 @@
   <link href="https://raw.githubusercontent.com/selimfirat/awesome-over-the-air-computation/main/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://github.com/selimfirat/awesome-over-the-air-computation" rel="alternate" type="text/html"/>
   <id>https://github.com/selimfirat/awesome-over-the-air-computation/feed.xml</id>
-  <updated>2026-12-14T22:56:34Z</updated>
+  <updated>2026-12-18T20:39:56Z</updated>
+  <entry>
+    <title>Implementing Neural Networks Over-the-Air via Reconfigurable Intelligent Surfaces</title>
+    <link href="https://doi.org/10.1109/twc.2026.3660908" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-over-the-air-computation#arxiv:2508.01840</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="Over-the-Air Edge Inference &amp; Privacy"/>
+    <summary>Jointly optimizes transceivers and RIS phase shifts in a MIMO over-the-air system to emulate fully connected neural network layers directly in the wireless propagation channel. Venue: IEEE Transactions on Wireless Communications (2026) | Citations: 16</summary>
+    <author><name>Meng Hua, Chenghong Bian, Haotian Wu, Denız Gündüz</name></author>
+  </entry>
+  <entry>
+    <title>Joint Design of Coding and Modulation for Digital Over-the-Air Computation</title>
+    <link href="https://doi.org/10.1109/jiot.2026.3655679" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-over-the-air-computation#arxiv:2311.06829</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="Power Control, MIMO, RIS &amp; Scaling Laws"/>
+    <summary>Co-designs channel coding and constellation mapping to reduce computation error in digital over-the-air aggregation over noisy multiple-access channels. Venue: IEEE Internet of Things Journal (2026) | Citations: 14</summary>
+    <author><name>Xin Xie, Cunqinq Hua, Jianan Hong, Yuejun Wei, Pengwenlong Gu</name></author>
+  </entry>
+  <entry>
+    <title>Out-of-Air Computation: Enabling Structured Function Extraction From Wireless Superposition</title>
+    <link href="https://doi.org/10.1109/twc.2026.3763406" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-over-the-air-computation#arxiv:2604.04312</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="Power Control, MIMO, RIS &amp; Scaling Laws"/>
+    <summary>Generalizes over-the-air computation to extract multiple structured nomographic functions simultaneously from a single superimposed wireless waveform. Venue: IEEE Transactions on Wireless Communications (2026) | Citations: 7</summary>
+    <author><name>Seyed Mohammad Azimi‐Abarghouyi</name></author>
+  </entry>
+  <entry>
+    <title>Energy-Efficient Over-the-Air Federated Learning via Pinching Antenna Systems</title>
+    <link href="https://doi.org/10.1109/icc59461.2026.11587052" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-over-the-air-computation#arxiv:2602.14250</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="Over-the-Air Federated Learning (AirFL)"/>
+    <summary>Deploys reconfigurable pinching antennas along dielectric waveguides to shorten effective wireless links and lower device energy consumption in AirFL. Venue: International Conference on Communications (2026) | Citations: 6</summary>
+    <author><name>Saba Asaad, Ali Bereyhi</name></author>
+  </entry>
+  <entry>
+    <title>Copula-Based Analysis of Fluid Antenna-Assisted Over-the-Air Computation</title>
+    <link href="https://doi.org/10.1109/lcomm.2026.3693114" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-over-the-air-computation#arxiv:2605.03280</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="Power Control, MIMO, RIS &amp; Scaling Laws"/>
+    <summary>Derives copula-based outage and MSE scaling expressions for fluid antenna-assisted AirComp under spatially correlated fading channels. Venue: IEEE Communications Letters (2026) | Citations: 5</summary>
+    <author><name>Saeid Pakravan, Mohsen Ahmadzadeh, Wessam Ajib, Ghosheh Abed Hodtani, Ming Zeng</name></author>
+  </entry>
+  <entry>
+    <title>A Unified Framework for Unbiased Non-Coherent Over-the-Air Computation</title>
+    <link href="https://doi.org/10.1109/tcomm.2026.3698903" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-over-the-air-computation#arxiv:2605.28453</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="Power Control, MIMO, RIS &amp; Scaling Laws"/>
+    <summary>Constructs a unified estimator family for unbiased non-coherent over-the-air computation without requiring transmit-side phase alignment or CSI. Venue: IEEE Transactions on Communications (2026) | Citations: 5</summary>
+    <author><name>Martin Dahl, Zheng Chen, Erik G. Larsson</name></author>
+  </entry>
+  <entry>
+    <title>MAP-Optimal Hierarchical Quantization and Amplitude-Shift QAM for Reliable Digital Over-the-Air Computation</title>
+    <link href="https://doi.org/10.1109/twc.2026.3676578" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-over-the-air-computation#doi:10.1109/twc.2026.3676578</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="Power Control, MIMO, RIS &amp; Scaling Laws"/>
+    <summary>Pairs maximum a posteriori hierarchical quantization with amplitude-shift QAM to improve reliability in digital over-the-air function computation. Venue: IEEE Transactions on Wireless Communications (2026) | Citations: 4</summary>
+    <author><name>Zeyang Li, Carlo Fischione</name></author>
+  </entry>
+  <entry>
+    <title>Robust Over-the-Air Federated Learning Under Imperfect CSI</title>
+    <link href="https://doi.org/10.1109/twc.2026.3684554" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-over-the-air-computation#doi:10.1109/twc.2026.3684554</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="Over-the-Air Federated Learning (AirFL)"/>
+    <summary>Derives robust transceiver power control and receive scaling rules that minimize worst-case aggregation error in AirFL under channel estimation uncertainty. Venue: IEEE Transactions on Wireless Communications (2026) | Citations: 3</summary>
+    <author><name>Hwanjin Kim, Hongjae Nam, Jonggyu Jang, Christopher G. Brinton, David J. Love</name></author>
+  </entry>
+  <entry>
+    <title>Movable Antenna-Enhanced RIS-Assisted Over-the-Air Computation</title>
+    <link href="https://doi.org/10.1109/twc.2026.3689864" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-over-the-air-computation#doi:10.1109/twc.2026.3689864</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="Power Control, MIMO, RIS &amp; Scaling Laws"/>
+    <summary>Jointly configures movable antenna positions, RIS phase shifts, and aggregation beamforming to minimize AirComp MSE. Venue: IEEE Transactions on Wireless Communications (2026) | Citations: 2</summary>
+    <author><name>Sun Mao, Chau Yuen, Lei Liu, Jingwen Li, Yuanwei Liu et al.</name></author>
+  </entry>
+  <entry>
+    <title>Channel-Coded Over-the-Air Computation</title>
+    <link href="https://doi.org/10.1109/lwc.2026.3742941" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-over-the-air-computation#arxiv:2605.02025</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="Power Control, MIMO, RIS &amp; Scaling Laws"/>
+    <summary>Applies nested linear channel coding to over-the-air computation to suppress additive noise while preserving linear function superposition. Venue: IEEE Wireless Communications Letters (2026) | Citations: 2</summary>
+    <author><name>Shudi Weng, Ming Xiao, Mikael Skoglund</name></author>
+  </entry>
+  <entry>
+    <title>Non-Coherent Over-the-Air Federated Learning: Protocol, Convergence, and Device Scheduling</title>
+    <link href="https://arxiv.org/abs/2609.08312" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-over-the-air-computation#arxiv:2609.08312</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="Over-the-Air Federated Learning (AirFL)"/>
+    <summary>Eliminates uplink phase synchronization in AirFL through a non-coherent aggregation protocol with explicit convergence bounds and device scheduling. Venue: arXiv (2026) | Citations: 1</summary>
+    <author><name>Haifeng Wen, Nicolò Michelusi, Osvaldo Simeone, Yang Yang, Hong Xing</name></author>
+  </entry>
+  <entry>
+    <title>Function Computation Over Multiple Access Channels via Hierarchical Constellations</title>
+    <link href="https://doi.org/10.1109/isit62367.2026.11653675" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-over-the-air-computation#arxiv:2601.12050</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="Power Control, MIMO, RIS &amp; Scaling Laws"/>
+    <summary>Designs hierarchical constellations for reliable digital function computation over noisy Gaussian multiple-access channels. Venue: IEEE International Symposium on Information Theory (ISIT) (2026) | Citations: 1</summary>
+    <author><name>Saeed Razavikia, Mohammad Kazemi, Denız Gündüz, Carlo Fischione</name></author>
+  </entry>
+  <entry>
+    <title>Analytically Characterized Optimal Power Control for Signal-Level-Integrated Sensing, Computing, and Communication in Federated Learning</title>
+    <link href="https://doi.org/10.1109/twc.2026.3747602" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-over-the-air-computation#arxiv:2604.26741</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="Over-the-Air Federated Learning (AirFL)"/>
+    <summary>Derives closed-form optimal power control policies for dual-functional sensing and over-the-air federated learning systems operating over shared spectrum. Venue: IEEE Transactions on Wireless Communications (2026) | Citations: 1</summary>
+    <author><name>Paul Zheng, Yao Zhu, Xiaopeng Yuan, Yulin Hu, Anke Schmeink</name></author>
+  </entry>
+  <entry>
+    <title>It Takes Two Moments: Rigidity and Limits of Continuous Encoders for Over-the-Air Computation</title>
+    <link href="https://arxiv.org/abs/2610.21536" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-over-the-air-computation#arxiv:2610.21536</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="Power Control, MIMO, RIS &amp; Scaling Laws"/>
+    <summary>Proves fundamental rigidity and moment-matching limits characterizing which functions admit low-distortion continuous encoders in AirComp. Venue: arXiv (2026) | Citations: 0 | Code: https://github.com/SaeedRazavikia/Rigidity-and-Limits-of-Continuous-Encoders</summary>
+    <author><name>Saeed Razavikia</name></author>
+  </entry>
+  <entry>
+    <title>AgileAirNeuro: Mobility-Robust Over-the-Air Neural Inference for Edge Intelligence</title>
+    <link href="https://doi.org/10.1109/jiot.2026.3730384" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-over-the-air-computation#doi:10.1109/jiot.2026.3730384</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="Over-the-Air Edge Inference &amp; Privacy"/>
+    <summary>Designs a mobility-resilient over-the-air neural inference scheme that mitigates time-varying channel distortion for moving edge devices. Venue: IEEE Internet of Things Journal (2026) | Citations: 0</summary>
+    <author><name>Peibo Wang, Bo Hu, Shanzhi Chen</name></author>
+  </entry>
+  <entry>
+    <title>Waveforms for Computing Over the Air: A groundbreaking approach that redefines data aggregation</title>
+    <link href="https://doi.org/10.1109/msp.2024.3500775" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-over-the-air-computation#arxiv:2405.17007</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="Power Control, MIMO, RIS &amp; Scaling Laws"/>
+    <summary>Surveys physical-layer waveform designs for analog and digital over-the-air computation, covering synchronization tolerances, modulation, and hardware constraints. Venue: IEEE Signal Processing Magazine (2025) | Citations: 40</summary>
+    <author><name>Ana I. Pérez-Neira, Marc Martinez-Gost, Alphan Şahin, Saeed Razavikia, Carlo Fischione et al.</name></author>
+  </entry>
+  <entry>
+    <title>Graph Neural Networks Over the Air for Decentralized Tasks in Wireless Networks</title>
+    <link href="https://doi.org/10.1109/tsp.2025.3534685" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-over-the-air-computation#arxiv:2302.08447</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="Over-the-Air Edge Inference &amp; Privacy"/>
+    <summary>Maps graph neural network neighborhood aggregation onto physical-layer wireless superposition to execute decentralized inference over fading interference channels. Venue: IEEE Transactions on Signal Processing (2025) | Citations: 18</summary>
+    <author><name>Zhan Gao, Denız Gündüz</name></author>
+  </entry>
+  <entry>
+    <title>AI-Based Fluid Antenna Design for Client Selection in Over-the-Air Federated Learning</title>
+    <link href="https://doi.org/10.1109/jiot.2025.3594141" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-over-the-air-computation#doi:10.1109/jiot.2025.3594141</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="Over-the-Air Federated Learning (AirFL)"/>
+    <summary>Optimizes fluid antenna port positions and client selection jointly via deep learning to reduce aggregation distortion in over-the-air federated learning. Venue: IEEE Internet of Things Journal (2025) | Citations: 18</summary>
+    <author><name>Mohsen Ahmadzadeh, Saeid Pakravan, Ghosheh Abed Hodtani, Ming Zeng, Qiang John Ye et al.</name></author>
+  </entry>
+  <entry>
+    <title>UAV-Assisted Integrated Communication and Over-the-Air Computation With Interference Awareness</title>
+    <link href="https://doi.org/10.1109/tcomm.2025.3588550" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-over-the-air-computation#arxiv:2507.04807</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="Power Control, MIMO, RIS &amp; Scaling Laws"/>
+    <summary>Co-optimizes UAV trajectory, power control, and interference suppression to support concurrent data communication and AirComp aggregation. Venue: IEEE Transactions on Communications (2025) | Citations: 17</summary>
+    <author><name>Xunqiang Lan, Xiao Tang, Ruonan Zhang, Bin Li, Yichen Wang et al.</name></author>
+  </entry>
+  <entry>
+    <title>Secure and Private Over-the-Air Federated Learning: Biased and Unbiased Aggregation Design</title>
+    <link href="https://doi.org/10.1109/twc.2025.3550159" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-over-the-air-computation#doi:10.1109/twc.2025.3550159</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="Over-the-Air Federated Learning (AirFL)"/>
+    <summary>Analyzes biased and unbiased over-the-air aggregation schemes that jointly enforce physical-layer security and differential privacy in wireless federated learning. Venue: IEEE Transactions on Wireless Communications (2025) | Citations: 17</summary>
+    <author><name>Na Yan, Kezhi Wang, Kangda Zhi, Cunhua Pan, Kok Keong Chai et al.</name></author>
+  </entry>
+  <entry>
+    <title>Beamforming Design for Active RIS-Aided Over-the-Air Computation</title>
+    <link href="https://doi.org/10.1109/tcomm.2025.3594775" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-over-the-air-computation#arxiv:2311.18418</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="Power Control, MIMO, RIS &amp; Scaling Laws"/>
+    <summary>Jointly optimizes active RIS reflection amplification and receiver beamforming to overcome double-fading attenuation in over-the-air computation. Venue: IEEE Transactions on Communications (2025) | Citations: 14</summary>
+    <author><name>Deyou Zhang, Ming Xiao, Chuang Shi, Mikael Skoglund, H. Vincent Poor</name></author>
+  </entry>
+  <entry>
+    <title>MIMO Over-the-Air Computation for Device-Edge Collaborative Inference</title>
+    <link href="https://doi.org/10.1109/twc.2025.3603537" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-over-the-air-computation#doi:10.1109/twc.2025.3603537</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="Over-the-Air Edge Inference &amp; Privacy"/>
+    <summary>Formulates MIMO over-the-air computation for multi-device collaborative edge inference by jointly optimizing transmit precoders and receive combiners for task accuracy. Venue: IEEE Transactions on Wireless Communications (2025) | Citations: 10</summary>
+    <author><name>Hanzhe Yang, Dingzhu Wen, Li You, Jingjing Wang, Sheng Wu et al.</name></author>
+  </entry>
   <entry>
     <title>Combating Interference for Over-the-Air Federated Learning: A Statistical Approach via RIS</title>
     <link href="https://doi.org/10.1109/tsp.2025.3536023" rel="alternate"/>
     <id>https://github.com/selimfirat/awesome-over-the-air-computation#arxiv:2501.16081</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Power Control, MIMO, RIS &amp; Scaling Laws"/>
-    <summary>Uses reconfigurable intelligent surfaces with statistical channel knowledge to suppress interference in over-the-air federated learning. Venue: IEEE Transactions on Signal Processing (2025) | Citations: 75</summary>
+    <summary>Uses reconfigurable intelligent surfaces with statistical channel knowledge to suppress interference in over-the-air federated learning. Venue: IEEE Transactions on Signal Processing (2025) | Citations: 76</summary>
     <author><name>Wei Shi, Jiacheng Yao, Wei Xu, Jindan Xu, Xiaohu You et al.</name></author>
   </entry>
   <entry>
@@ -21,7 +219,7 @@
     <id>https://github.com/selimfirat/awesome-over-the-air-computation#arxiv:2508.15185</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Over-the-Air Federated Learning (AirFL)"/>
-    <summary>Jointly optimizes radar sensing waveforms and analog over-the-air gradient aggregation beams for dual-functional federated edge learning. Venue: IEEE Transactions on Wireless Communications (2025) | Citations: 64 | Code: https://github.com/Sijing129/ISCC-FL</summary>
+    <summary>Jointly optimizes radar sensing waveforms and analog over-the-air gradient aggregation beams for dual-functional federated edge learning. Venue: IEEE Transactions on Wireless Communications (2025) | Citations: 66 | Code: https://github.com/Sijing129/ISCC-FL</summary>
     <author><name>Dingzhu Wen, Sijing Xie, Xiaowen Cao, Yuanhao Cui, Jie Xu et al.</name></author>
   </entry>
   <entry>
@@ -66,7 +264,7 @@
     <id>https://github.com/selimfirat/awesome-over-the-air-computation#arxiv:2307.00974</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Over-the-Air Federated Learning (AirFL)"/>
-    <summary>Reviews convergence analysis, channel fading mitigation, and privacy trade-offs in analog over-the-air federated learning systems. Venue: Fundamental Research (2024) | Citations: 74</summary>
+    <summary>Reviews convergence analysis, channel fading mitigation, and privacy trade-offs in analog over-the-air federated learning systems. Venue: Fundamental Research (2024) | Citations: 76</summary>
     <author><name>Bingnan Xiao, Xichen Yu, Wei Ni, Xin Wang, H. Vincent Poor</name></author>
   </entry>
   <entry>
@@ -93,7 +291,7 @@
     <id>https://github.com/selimfirat/awesome-over-the-air-computation#arxiv:2211.16162</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Over-the-Air Federated Learning (AirFL)"/>
-    <summary>Organizes edge devices into multi-tier clusters that perform local over-the-air aggregation before relaying updates to a cloud server. Venue: IEEE Transactions on Wireless Communications (2024) | Citations: 40</summary>
+    <summary>Organizes edge devices into multi-tier clusters that perform local over-the-air aggregation before relaying updates to a cloud server. Venue: IEEE Transactions on Wireless Communications (2024) | Citations: 41</summary>
     <author><name>Seyed Mohammad Azimi‐Abarghouyi, Viktória Fodor</name></author>
   </entry>
   <entry>
@@ -111,7 +309,7 @@
     <id>https://github.com/selimfirat/awesome-over-the-air-computation#arxiv:2210.11350</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Power Control, MIMO, RIS &amp; Scaling Laws"/>
-    <summary>Surveys waveform superposition theory, synchronization protocols, transceiver designs, and edge AI applications for over-the-air computation. Venue: IEEE Communications Surveys &amp; Tutorials (2023) | Citations: 249</summary>
+    <summary>Surveys waveform superposition theory, synchronization protocols, transceiver designs, and edge AI applications for over-the-air computation. Venue: IEEE Communications Surveys &amp; Tutorials (2023) | Citations: 251</summary>
     <author><name>Alphan Şahin, Rui Yang</name></author>
   </entry>
   <entry>
@@ -165,7 +363,7 @@
     <id>https://github.com/selimfirat/awesome-over-the-air-computation#arxiv:1812.11750</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Over-the-Air Federated Learning (AirFL)"/>
-    <summary>Formulates joint device selection and receive beamforming for fast global model aggregation via over-the-air computation. Venue: IEEE Transactions on Wireless Communications (2020) | Citations: 1273</summary>
+    <summary>Formulates joint device selection and receive beamforming for fast global model aggregation via over-the-air computation. Venue: IEEE Transactions on Wireless Communications (2020) | Citations: 1278</summary>
     <author><name>Kai Yang, Tao Jiang, Yuanming Shi, Zhi Jun Ding</name></author>
   </entry>
   <entry>
@@ -174,7 +372,7 @@
     <id>https://github.com/selimfirat/awesome-over-the-air-computation#arxiv:1906.06858</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Power Control, MIMO, RIS &amp; Scaling Laws"/>
-    <summary>Derives optimal transmit power control and receive scaling policies minimizing AirComp mean-squared error under fading. Venue: IEEE Transactions on Wireless Communications (2020) | Citations: 296</summary>
+    <summary>Derives optimal transmit power control and receive scaling policies minimizing AirComp mean-squared error under fading. Venue: IEEE Transactions on Wireless Communications (2020) | Citations: 297</summary>
     <author><name>Xiaowen Cao, Guangxu Zhu, Jie Xu, Kaibin Huang</name></author>
   </entry>
   <entry>
@@ -192,7 +390,7 @@
     <id>https://github.com/selimfirat/awesome-over-the-air-computation#arxiv:1812.11494</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Over-the-Air Federated Learning (AirFL)"/>
-    <summary>Introduces broadband analog aggregation across OFDM subcarriers with truncated channel inversion to cut federated edge learning latency. Venue: IEEE Transactions on Wireless Communications (2019) | Citations: 934</summary>
+    <summary>Introduces broadband analog aggregation across OFDM subcarriers with truncated channel inversion to cut federated edge learning latency. Venue: IEEE Transactions on Wireless Communications (2019) | Citations: 939</summary>
     <author><name>Guangxu Zhu, Yong Wang, Kaibin Huang</name></author>
   </entry>
   <entry>
@@ -201,7 +399,7 @@
     <id>https://github.com/selimfirat/awesome-over-the-air-computation#arxiv:1803.11129</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Power Control, MIMO, RIS &amp; Scaling Laws"/>
-    <summary>Designs spatial MIMO beamforming and equalization for simultaneous multimodal sensor fusion over the air. Venue: IEEE Internet of Things Journal (2018) | Citations: 309</summary>
+    <summary>Designs spatial MIMO beamforming and equalization for simultaneous multimodal sensor fusion over the air. Venue: IEEE Internet of Things Journal (2018) | Citations: 310</summary>
     <author><name>Guangxu Zhu, Kaibin Huang</name></author>
   </entry>
 </feed>

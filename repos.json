@@ -84,16 +84,28 @@
     "star_delta": 0
   },
   {
+    "slug": "SaeedRazavikia/Rigidity-and-Limits-of-Continuous-Encoders",
+    "url": "https://github.com/SaeedRazavikia/Rigidity-and-Limits-of-Continuous-Encoders",
+    "stars": 0,
+    "stars_human": "0",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2610.21536",
+    "paper_name": "Continuous Encoder Limits",
+    "paper_url": "https://arxiv.org/abs/2610.21536",
+    "description": "Proves fundamental rigidity and moment-matching limits characterizing which functions admit low-distortion continuous encoders in AirComp.",
+    "star_delta": 0
+  },
+  {
     "slug": "NVlabs/sionna",
     "url": "https://github.com/NVlabs/sionna",
-    "stars": 1752,
+    "stars": 1763,
     "stars_human": "1.8k",
     "category": "Simulation Toolkits",
     "paper_key": null,
     "paper_name": "",
     "paper_url": "",
     "description": "GPU-accelerated open-source library for physical-layer wireless communication research.",
-    "star_delta": 0
+    "star_delta": 11
   },
   {
     "slug": "ipc-lab/kaira",
